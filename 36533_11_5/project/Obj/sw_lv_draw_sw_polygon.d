@@ -1,0 +1,320 @@
+Obj/sw_lv_draw_sw_polygon.o: \
+ ../sdk/lib/lvgl/src/draw/sw/lv_draw_sw_polygon.c \
+ ../sdk/lib/lvgl/src/draw/sw/lv_draw_sw.h \
+ ../sdk/lib/lvgl/src/draw/sw/lv_draw_sw_blend.h \
+ ../sdk/lib/lvgl/src/draw/sw/../lv_draw_mask.h \
+ ../sdk/lib/lvgl/src/draw/sw/../../misc/lv_area.h \
+ ../sdk/lib/lvgl/src/draw/sw/../../misc/../lv_conf_internal.h \
+ ../sdk/lib/lvgl/src/draw/sw/../../misc/../lv_conf_kconfig.h \
+ ../sdk/lib/lvgl/lv_conf.h ../sdk/app/custom_mem/custom_mem.h \
+ sys_config.h project_config.h ../sdk/include/typesdef.h \
+ ../sdk/include/errno.h ../sdk/include/osal/csky/typesdef.h \
+ ../sdk/include/osal/csky/defs.h ../sdk/include/osal/csky/byteshift.h \
+ ../sdk/include/chip/tx_platform.h ../sdk/include/chip/txw81x/txw81x.h \
+ ../csky/csi_core/include/csi_core.h ../csky/csi_core/include/core_803.h \
+ ../csky/csi_core/include/csi_gcc.h \
+ ../sdk/include/chip/txw81x/pin_names.h \
+ ../sdk/include/chip/txw81x/io_mask.h \
+ ../sdk/include/chip/txw81x/io_function.h \
+ ../sdk/include/chip/txw81x/io_function.h \
+ ../sdk/include/chip/txw81x/adc_voltage_type.h \
+ ../sdk/include/chip/txw81x/sysctrl.h ../sdk/include/chip/txw81x/pmu.h \
+ ../sdk/include/chip/txw81x/misc.h ../sdk/include/chip/txw81x/pmu.h \
+ ../sdk/include/chip/txw81x/misc.h ../sdk/include/chip/txw81x/boot_lib.h \
+ ../sdk/include/chip/txw81x/test_atcmd.h ../sdk/include/version.h \
+ ../sdk/include/svn_version.h ../sdk/include/app_version.h \
+ ../sdk/include/osal/string.h ../sdk/include/osal/csky/string.h \
+ ../sdk/include/osal/sleep.h ../sdk/include/osal/csky/sleep.h \
+ ../csky/csi_kernel/rhino/arch/include/k_config.h \
+ ../csky/configs/csi_config.h ../sdk/include/osal/time.h \
+ ../sdk/include/osal/csky/time.h ../sdk/include/lib/heap/sysheap.h \
+ ../sdk/include/lib/heap/mmpool.h ../sdk/include/list.h \
+ ../sdk/include/lib/heap/sysheap_psram.h \
+ ../sdk/include/lib/heap/sysheap.h ../sdk/include/lib/heap/mtrace.h \
+ ../sdk/lib/lvgl/src/draw/sw/../../misc/lv_color.h \
+ ../sdk/lib/lvgl/src/draw/sw/../../misc/lv_assert.h \
+ ../sdk/lib/lvgl/src/draw/sw/../../misc/lv_log.h \
+ ../sdk/lib/lvgl/src/draw/sw/../../misc/lv_types.h \
+ ../sdk/lib/lvgl/src/draw/sw/../../misc/lv_mem.h \
+ ../sdk/lib/lvgl/src/draw/sw/../../misc/lv_math.h \
+ ../sdk/lib/lvgl/src/draw/sw/../../misc/lv_math.h \
+ ../sdk/lib/lvgl/src/draw/sw/../../misc/lv_color.h \
+ ../sdk/lib/lvgl/src/draw/sw/../../misc/lv_area.h \
+ ../sdk/lib/lvgl/src/draw/sw/../../misc/lv_style.h \
+ ../sdk/lib/lvgl/src/draw/sw/../../misc/../font/lv_font.h \
+ e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h \
+ ../sdk/lib/lvgl/src/draw/sw/../../misc/../font/lv_symbol_def.h \
+ e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_area.h \
+ ../sdk/lib/lvgl/src/draw/sw/../../misc/lv_color.h \
+ ../sdk/lib/lvgl/src/draw/sw/../../misc/lv_area.h \
+ ../sdk/lib/lvgl/src/draw/sw/../../misc/lv_anim.h \
+ ../sdk/lib/lvgl/src/draw/sw/../../misc/lv_txt.h \
+ ../sdk/lib/lvgl/src/draw/sw/../../misc/lv_printf.h \
+ ../sdk/lib/lvgl/src/draw/sw/../../misc/lv_bidi.h \
+ ../sdk/lib/lvgl/src/draw/sw/../../misc/lv_style_gen.h \
+ ../sdk/lib/lvgl/src/draw/sw/../lv_draw.h \
+ ../sdk/lib/lvgl/src/draw/sw/../../lv_conf_internal.h \
+ ../sdk/lib/lvgl/src/draw/sw/../../misc/lv_style.h \
+ ../sdk/lib/lvgl/src/draw/sw/../../misc/lv_txt.h \
+ ../sdk/lib/lvgl/src/draw/sw/../lv_img_decoder.h \
+ ../sdk/lib/lvgl/src/draw/sw/../lv_img_buf.h \
+ ../sdk/lib/lvgl/src/draw/sw/../../misc/lv_fs.h \
+ ../sdk/lib/lvgl/src/draw/sw/../../misc/lv_types.h \
+ ../sdk/lib/lvgl/src/draw/sw/../lv_img_cache.h \
+ ../sdk/lib/lvgl/src/draw/sw/../lv_draw_rect.h \
+ ../sdk/lib/lvgl/src/draw/sw/../sw/lv_draw_sw_gradient.h \
+ ../sdk/lib/lvgl/src/draw/sw/../sw/lv_draw_sw_dither.h \
+ ../sdk/lib/lvgl/src/draw/sw/../sw/../../core/lv_obj_pos.h \
+ e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_area.h \
+ ../sdk/lib/lvgl/src/draw/sw/../sw/../../misc/lv_color.h \
+ ../sdk/lib/lvgl/src/draw/sw/../sw/../../misc/lv_style.h \
+ ../sdk/lib/lvgl/src/draw/sw/../lv_draw_label.h \
+ ../sdk/lib/lvgl/src/draw/sw/../../misc/lv_bidi.h \
+ ../sdk/lib/lvgl/src/draw/sw/../lv_draw_img.h \
+ ../sdk/lib/lvgl/src/draw/sw/../lv_draw_line.h \
+ ../sdk/lib/lvgl/src/draw/sw/../lv_draw_triangle.h \
+ ../sdk/lib/lvgl/src/draw/sw/../lv_draw_arc.h \
+ ../sdk/lib/lvgl/src/draw/sw/../lv_draw_mask.h \
+ ../sdk/lib/lvgl/src/draw/sw/../lv_draw_transform.h \
+ ../sdk/lib/lvgl/src/draw/sw/../lv_draw_layer.h \
+ ../sdk/lib/lvgl/src/draw/sw/../../hal/lv_hal_disp.h \
+ ../sdk/lib/lvgl/src/draw/sw/../../hal/lv_hal.h \
+ ../sdk/lib/lvgl/src/draw/sw/../../hal/lv_hal_disp.h \
+ ../sdk/lib/lvgl/src/draw/sw/../../hal/lv_hal_indev.h \
+ ../sdk/lib/lvgl/src/draw/sw/../../hal/../lv_conf_internal.h \
+ ../sdk/lib/lvgl/src/draw/sw/../../hal/../misc/lv_area.h \
+ ../sdk/lib/lvgl/src/draw/sw/../../hal/../misc/lv_timer.h \
+ e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h \
+ e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\hal\lv_hal_tick.h \
+ e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h \
+ ../sdk/lib/lvgl/src/draw/sw/../../hal/lv_hal_tick.h \
+ ../sdk/lib/lvgl/src/draw/sw/../../hal/../draw/lv_draw.h \
+ ../sdk/lib/lvgl/src/draw/sw/../../hal/../misc/lv_color.h \
+ ../sdk/lib/lvgl/src/draw/sw/../../hal/../misc/lv_ll.h \
+ ../sdk/lib/lvgl/src/draw/sw/../../misc/lv_math.h \
+ ../sdk/lib/lvgl/src/draw/sw/../../misc/lv_mem.h \
+ ../sdk/lib/lvgl/src/draw/sw/../lv_draw_rect.h
+
+../sdk/lib/lvgl/src/draw/sw/lv_draw_sw.h:
+
+../sdk/lib/lvgl/src/draw/sw/lv_draw_sw_blend.h:
+
+../sdk/lib/lvgl/src/draw/sw/../lv_draw_mask.h:
+
+../sdk/lib/lvgl/src/draw/sw/../../misc/lv_area.h:
+
+../sdk/lib/lvgl/src/draw/sw/../../misc/../lv_conf_internal.h:
+
+../sdk/lib/lvgl/src/draw/sw/../../misc/../lv_conf_kconfig.h:
+
+../sdk/lib/lvgl/lv_conf.h:
+
+../sdk/app/custom_mem/custom_mem.h:
+
+sys_config.h:
+
+project_config.h:
+
+../sdk/include/typesdef.h:
+
+../sdk/include/errno.h:
+
+../sdk/include/osal/csky/typesdef.h:
+
+../sdk/include/osal/csky/defs.h:
+
+../sdk/include/osal/csky/byteshift.h:
+
+../sdk/include/chip/tx_platform.h:
+
+../sdk/include/chip/txw81x/txw81x.h:
+
+../csky/csi_core/include/csi_core.h:
+
+../csky/csi_core/include/core_803.h:
+
+../csky/csi_core/include/csi_gcc.h:
+
+../sdk/include/chip/txw81x/pin_names.h:
+
+../sdk/include/chip/txw81x/io_mask.h:
+
+../sdk/include/chip/txw81x/io_function.h:
+
+../sdk/include/chip/txw81x/io_function.h:
+
+../sdk/include/chip/txw81x/adc_voltage_type.h:
+
+../sdk/include/chip/txw81x/sysctrl.h:
+
+../sdk/include/chip/txw81x/pmu.h:
+
+../sdk/include/chip/txw81x/misc.h:
+
+../sdk/include/chip/txw81x/pmu.h:
+
+../sdk/include/chip/txw81x/misc.h:
+
+../sdk/include/chip/txw81x/boot_lib.h:
+
+../sdk/include/chip/txw81x/test_atcmd.h:
+
+../sdk/include/version.h:
+
+../sdk/include/svn_version.h:
+
+../sdk/include/app_version.h:
+
+../sdk/include/osal/string.h:
+
+../sdk/include/osal/csky/string.h:
+
+../sdk/include/osal/sleep.h:
+
+../sdk/include/osal/csky/sleep.h:
+
+../csky/csi_kernel/rhino/arch/include/k_config.h:
+
+../csky/configs/csi_config.h:
+
+../sdk/include/osal/time.h:
+
+../sdk/include/osal/csky/time.h:
+
+../sdk/include/lib/heap/sysheap.h:
+
+../sdk/include/lib/heap/mmpool.h:
+
+../sdk/include/list.h:
+
+../sdk/include/lib/heap/sysheap_psram.h:
+
+../sdk/include/lib/heap/sysheap.h:
+
+../sdk/include/lib/heap/mtrace.h:
+
+../sdk/lib/lvgl/src/draw/sw/../../misc/lv_color.h:
+
+../sdk/lib/lvgl/src/draw/sw/../../misc/lv_assert.h:
+
+../sdk/lib/lvgl/src/draw/sw/../../misc/lv_log.h:
+
+../sdk/lib/lvgl/src/draw/sw/../../misc/lv_types.h:
+
+../sdk/lib/lvgl/src/draw/sw/../../misc/lv_mem.h:
+
+../sdk/lib/lvgl/src/draw/sw/../../misc/lv_math.h:
+
+../sdk/lib/lvgl/src/draw/sw/../../misc/lv_math.h:
+
+../sdk/lib/lvgl/src/draw/sw/../../misc/lv_color.h:
+
+../sdk/lib/lvgl/src/draw/sw/../../misc/lv_area.h:
+
+../sdk/lib/lvgl/src/draw/sw/../../misc/lv_style.h:
+
+../sdk/lib/lvgl/src/draw/sw/../../misc/../font/lv_font.h:
+
+e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h:
+
+../sdk/lib/lvgl/src/draw/sw/../../misc/../font/lv_symbol_def.h:
+
+e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_area.h:
+
+../sdk/lib/lvgl/src/draw/sw/../../misc/lv_color.h:
+
+../sdk/lib/lvgl/src/draw/sw/../../misc/lv_area.h:
+
+../sdk/lib/lvgl/src/draw/sw/../../misc/lv_anim.h:
+
+../sdk/lib/lvgl/src/draw/sw/../../misc/lv_txt.h:
+
+../sdk/lib/lvgl/src/draw/sw/../../misc/lv_printf.h:
+
+../sdk/lib/lvgl/src/draw/sw/../../misc/lv_bidi.h:
+
+../sdk/lib/lvgl/src/draw/sw/../../misc/lv_style_gen.h:
+
+../sdk/lib/lvgl/src/draw/sw/../lv_draw.h:
+
+../sdk/lib/lvgl/src/draw/sw/../../lv_conf_internal.h:
+
+../sdk/lib/lvgl/src/draw/sw/../../misc/lv_style.h:
+
+../sdk/lib/lvgl/src/draw/sw/../../misc/lv_txt.h:
+
+../sdk/lib/lvgl/src/draw/sw/../lv_img_decoder.h:
+
+../sdk/lib/lvgl/src/draw/sw/../lv_img_buf.h:
+
+../sdk/lib/lvgl/src/draw/sw/../../misc/lv_fs.h:
+
+../sdk/lib/lvgl/src/draw/sw/../../misc/lv_types.h:
+
+../sdk/lib/lvgl/src/draw/sw/../lv_img_cache.h:
+
+../sdk/lib/lvgl/src/draw/sw/../lv_draw_rect.h:
+
+../sdk/lib/lvgl/src/draw/sw/../sw/lv_draw_sw_gradient.h:
+
+../sdk/lib/lvgl/src/draw/sw/../sw/lv_draw_sw_dither.h:
+
+../sdk/lib/lvgl/src/draw/sw/../sw/../../core/lv_obj_pos.h:
+
+e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_area.h:
+
+../sdk/lib/lvgl/src/draw/sw/../sw/../../misc/lv_color.h:
+
+../sdk/lib/lvgl/src/draw/sw/../sw/../../misc/lv_style.h:
+
+../sdk/lib/lvgl/src/draw/sw/../lv_draw_label.h:
+
+../sdk/lib/lvgl/src/draw/sw/../../misc/lv_bidi.h:
+
+../sdk/lib/lvgl/src/draw/sw/../lv_draw_img.h:
+
+../sdk/lib/lvgl/src/draw/sw/../lv_draw_line.h:
+
+../sdk/lib/lvgl/src/draw/sw/../lv_draw_triangle.h:
+
+../sdk/lib/lvgl/src/draw/sw/../lv_draw_arc.h:
+
+../sdk/lib/lvgl/src/draw/sw/../lv_draw_mask.h:
+
+../sdk/lib/lvgl/src/draw/sw/../lv_draw_transform.h:
+
+../sdk/lib/lvgl/src/draw/sw/../lv_draw_layer.h:
+
+../sdk/lib/lvgl/src/draw/sw/../../hal/lv_hal_disp.h:
+
+../sdk/lib/lvgl/src/draw/sw/../../hal/lv_hal.h:
+
+../sdk/lib/lvgl/src/draw/sw/../../hal/lv_hal_disp.h:
+
+../sdk/lib/lvgl/src/draw/sw/../../hal/lv_hal_indev.h:
+
+../sdk/lib/lvgl/src/draw/sw/../../hal/../lv_conf_internal.h:
+
+../sdk/lib/lvgl/src/draw/sw/../../hal/../misc/lv_area.h:
+
+../sdk/lib/lvgl/src/draw/sw/../../hal/../misc/lv_timer.h:
+
+e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h:
+
+e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\hal\lv_hal_tick.h:
+
+e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h:
+
+../sdk/lib/lvgl/src/draw/sw/../../hal/lv_hal_tick.h:
+
+../sdk/lib/lvgl/src/draw/sw/../../hal/../draw/lv_draw.h:
+
+../sdk/lib/lvgl/src/draw/sw/../../hal/../misc/lv_color.h:
+
+../sdk/lib/lvgl/src/draw/sw/../../hal/../misc/lv_ll.h:
+
+../sdk/lib/lvgl/src/draw/sw/../../misc/lv_math.h:
+
+../sdk/lib/lvgl/src/draw/sw/../../misc/lv_mem.h:
+
+../sdk/lib/lvgl/src/draw/sw/../lv_draw_rect.h:

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Session Name="E:\36533_11_5\36533_11_5\project\fpv_app_umac4.cdkws">
+  <int Value="4" Name="m_selectedTab"/>
+  <wxString Value="E:\36533_11_5\36533_11_5\project\fpv_app_umac4.cdkws" Name="m_workspaceName"/>
+  <TabInfoArray Name="TabInfoArray">
+    <TabInfo>
+      <wxString Value="E:\36533_11_5\36533_11_5\sdk\lib\fly_gui\fly_demo.c" Name="FileName"/>
+      <wxString Value="fpv_app_umac4" Name="ProjectName"/>
+      <int Value="1730" Name="FirstVisibleLine"/>
+      <int Value="1757" Name="CurrentLine"/>
+      <wxArrayString Name="Bookmarks"/>
+      <IntVector Name="CollapsedFolds"/>
+    </TabInfo>
+    <TabInfo>
+      <wxString Value="E:\36533_11_5\36533_11_5\sdk\lib\fly_gui\fly_demo.h" Name="FileName"/>
+      <wxString Value="fpv_app_umac4" Name="ProjectName"/>
+      <int Value="178" Name="FirstVisibleLine"/>
+      <int Value="199" Name="CurrentLine"/>
+      <wxArrayString Name="Bookmarks"/>
+      <IntVector Name="CollapsedFolds"/>
+    </TabInfo>
+    <TabInfo>
+      <wxString Value="E:\36533_11_5\36533_11_5\sdk\lib\fly_gui\fly_res\ui_bgLogo.c" Name="FileName"/>
+      <wxString Value="fpv_app_umac4" Name="ProjectName"/>
+      <int Value="0" Name="FirstVisibleLine"/>
+      <int Value="0" Name="CurrentLine"/>
+      <wxArrayString Name="Bookmarks"/>
+      <IntVector Name="CollapsedFolds"/>
+    </TabInfo>
+    <TabInfo>
+      <wxString Value="E:\36533_11_5\36533_11_5\project\client_code\babymonitor\babyprotocol.c" Name="FileName"/>
+      <wxString Value="fpv_app_umac4" Name="ProjectName"/>
+      <int Value="1097" Name="FirstVisibleLine"/>
+      <int Value="1137" Name="CurrentLine"/>
+      <wxArrayString Name="Bookmarks"/>
+      <IntVector Name="CollapsedFolds"/>
+    </TabInfo>
+    <TabInfo>
+      <wxString Value="E:\36533_11_5\36533_11_5\sdk\include\lib\lcd\lcd.h" Name="FileName"/>
+      <wxString Value="fpv_app_umac4" Name="ProjectName"/>
+      <int Value="7" Name="FirstVisibleLine"/>
+      <int Value="25" Name="CurrentLine"/>
+      <wxArrayString Name="Bookmarks"/>
+      <IntVector Name="CollapsedFolds"/>
+    </TabInfo>
+  </TabInfoArray>
+  <SerializedObject Name="m_breakpoints">
+    <long Value="0" Name="Count"/>
+  </SerializedObject>
+</Session>
