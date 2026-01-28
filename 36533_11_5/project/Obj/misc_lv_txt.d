@@ -36,9 +36,9 @@ Obj/misc_lv_txt.o: ../sdk/lib/lvgl/src/misc/lv_txt.c \
  ../sdk/lib/lvgl/src/misc/../draw/lv_draw.h \
  ../sdk/lib/lvgl/src/misc/../draw/../lv_conf_internal.h \
  ../sdk/lib/lvgl/src/misc/../draw/../misc/lv_style.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\font\lv_font.h \
+ ../sdk/lib/lvgl/src/misc/../draw/../misc/../font/lv_font.h \
  ../sdk/lib/lvgl/src/misc/../draw/../misc/lv_color.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h \
+ ../sdk/lib/lvgl/src/misc/../draw/../misc/../lv_conf_internal.h \
  ../sdk/lib/lvgl/src/misc/../draw/../misc/lv_assert.h \
  ../sdk/lib/lvgl/src/misc/../draw/../misc/lv_log.h \
  ../sdk/lib/lvgl/src/misc/../draw/../misc/lv_types.h \
@@ -61,7 +61,7 @@ Obj/misc_lv_txt.o: ../sdk/lib/lvgl/src/misc/lv_txt.c \
  ../sdk/lib/lvgl/src/misc/../draw/sw/lv_draw_sw_gradient.h \
  ../sdk/lib/lvgl/src/misc/../draw/sw/lv_draw_sw_dither.h \
  ../sdk/lib/lvgl/src/misc/../draw/sw/../../core/lv_obj_pos.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_area.h \
+ ../sdk/lib/lvgl/src/misc/../draw/sw/../../core/../misc/lv_area.h \
  ../sdk/lib/lvgl/src/misc/../draw/sw/../../misc/lv_color.h \
  ../sdk/lib/lvgl/src/misc/../draw/sw/../../misc/lv_style.h \
  ../sdk/lib/lvgl/src/misc/../draw/lv_draw_label.h \
@@ -191,11 +191,11 @@ project_config.h:
 
 ../sdk/lib/lvgl/src/misc/../draw/../misc/lv_style.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\font\lv_font.h:
+../sdk/lib/lvgl/src/misc/../draw/../misc/../font/lv_font.h:
 
 ../sdk/lib/lvgl/src/misc/../draw/../misc/lv_color.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h:
+../sdk/lib/lvgl/src/misc/../draw/../misc/../lv_conf_internal.h:
 
 ../sdk/lib/lvgl/src/misc/../draw/../misc/lv_assert.h:
 
@@ -241,7 +241,7 @@ e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h:
 
 ../sdk/lib/lvgl/src/misc/../draw/sw/../../core/lv_obj_pos.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_area.h:
+../sdk/lib/lvgl/src/misc/../draw/sw/../../core/../misc/lv_area.h:
 
 ../sdk/lib/lvgl/src/misc/../draw/sw/../../misc/lv_color.h:
 

@@ -30,7 +30,7 @@ Obj/misc_lv_style_gen.o: ../sdk/lib/lvgl/src/misc/lv_style_gen.c \
  ../sdk/include/lib/heap/sysheap.h ../sdk/include/lib/heap/mtrace.h \
  ../sdk/lib/lvgl/src/misc/../font/lv_symbol_def.h \
  ../sdk/lib/lvgl/src/misc/../font/../misc/lv_area.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h \
+ ../sdk/lib/lvgl/src/misc/../font/../misc/../lv_conf_internal.h \
  ../sdk/lib/lvgl/src/misc/lv_color.h \
  ../sdk/lib/lvgl/src/misc/../lv_conf_internal.h \
  ../sdk/lib/lvgl/src/misc/lv_assert.h ../sdk/lib/lvgl/src/misc/lv_log.h \
@@ -138,7 +138,7 @@ project_config.h:
 
 ../sdk/lib/lvgl/src/misc/../font/../misc/lv_area.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h:
+../sdk/lib/lvgl/src/misc/../font/../misc/../lv_conf_internal.h:
 
 ../sdk/lib/lvgl/src/misc/lv_color.h:
 

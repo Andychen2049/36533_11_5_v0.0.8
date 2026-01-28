@@ -1,8 +1,8 @@
 Obj/led_lv_led.o: ../sdk/lib/lvgl/src/widgets/led/lv_led.c \
  ../sdk/lib/lvgl/src/widgets/led/lv_led.h \
  ../sdk/lib/lvgl/src/widgets/led/../../core/lv_obj.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\lv_conf_kconfig.h \
+ ../sdk/lib/lvgl/src/widgets/led/../../core/../lv_conf_internal.h \
+ ../sdk/lib/lvgl/src/widgets/led/../../core/../lv_conf_kconfig.h \
  ../sdk/lib/lvgl/lv_conf.h ../sdk/app/custom_mem/custom_mem.h \
  sys_config.h project_config.h ../sdk/include/typesdef.h \
  ../sdk/include/errno.h ../sdk/include/osal/csky/typesdef.h \
@@ -28,100 +28,103 @@ Obj/led_lv_led.o: ../sdk/lib/lvgl/src/widgets/led/lv_led.c \
  ../sdk/include/lib/heap/mmpool.h ../sdk/include/list.h \
  ../sdk/include/lib/heap/sysheap_psram.h \
  ../sdk/include/lib/heap/sysheap.h ../sdk/include/lib/heap/mtrace.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_style.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\font\lv_font.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\font\lv_symbol_def.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_area.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_color.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_assert.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_log.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_types.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_mem.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_math.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_area.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_anim.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_txt.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_printf.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_bidi.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_style_gen.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_types.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_area.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_color.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_assert.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\hal\lv_hal.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\hal\lv_hal_disp.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\hal\lv_hal.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\draw\lv_draw.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_style.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_txt.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\draw\lv_img_decoder.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\draw\lv_img_buf.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_color.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_area.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_fs.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_types.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\draw\lv_img_cache.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\draw\lv_draw_rect.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\draw\sw/lv_draw_sw_gradient.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\draw\sw/lv_draw_sw_dither.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\core\lv_obj_pos.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_area.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_color.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_style.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\draw\lv_draw_label.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_bidi.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\draw\lv_draw_img.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\draw\lv_draw_line.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\draw\lv_draw_triangle.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\draw\lv_draw_arc.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\draw\lv_draw_mask.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_math.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\draw\lv_draw_transform.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\draw\lv_draw_layer.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_color.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_area.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_ll.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_timer.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\hal\lv_hal_tick.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\hal\lv_hal_indev.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\hal\lv_hal_tick.h \
+ ../sdk/lib/lvgl/src/widgets/led/../../core/../misc/lv_style.h \
+ ../sdk/lib/lvgl/src/widgets/led/../../core/../misc/../font/lv_font.h \
+ e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h \
+ ../sdk/lib/lvgl/src/widgets/led/../../core/../misc/../font/lv_symbol_def.h \
+ e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\misc\lv_area.h \
+ e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h \
+ ../sdk/lib/lvgl/src/widgets/led/../../core/../misc/lv_color.h \
+ ../sdk/lib/lvgl/src/widgets/led/../../core/../misc/../lv_conf_internal.h \
+ ../sdk/lib/lvgl/src/widgets/led/../../core/../misc/lv_assert.h \
+ ../sdk/lib/lvgl/src/widgets/led/../../core/../misc/lv_log.h \
+ ../sdk/lib/lvgl/src/widgets/led/../../core/../misc/lv_types.h \
+ ../sdk/lib/lvgl/src/widgets/led/../../core/../misc/lv_mem.h \
+ ../sdk/lib/lvgl/src/widgets/led/../../core/../misc/lv_math.h \
+ ../sdk/lib/lvgl/src/widgets/led/../../core/../misc/lv_area.h \
+ ../sdk/lib/lvgl/src/widgets/led/../../core/../misc/lv_anim.h \
+ ../sdk/lib/lvgl/src/widgets/led/../../core/../misc/lv_txt.h \
+ ../sdk/lib/lvgl/src/widgets/led/../../core/../misc/lv_printf.h \
+ ../sdk/lib/lvgl/src/widgets/led/../../core/../misc/lv_bidi.h \
+ ../sdk/lib/lvgl/src/widgets/led/../../core/../misc/lv_style_gen.h \
+ ../sdk/lib/lvgl/src/widgets/led/../../core/../misc/lv_types.h \
+ ../sdk/lib/lvgl/src/widgets/led/../../core/../misc/lv_area.h \
+ ../sdk/lib/lvgl/src/widgets/led/../../core/../misc/lv_color.h \
+ ../sdk/lib/lvgl/src/widgets/led/../../core/../misc/lv_assert.h \
+ ../sdk/lib/lvgl/src/widgets/led/../../core/../hal/lv_hal.h \
+ ../sdk/lib/lvgl/src/widgets/led/../../core/../hal/lv_hal_disp.h \
+ ../sdk/lib/lvgl/src/widgets/led/../../core/../hal/lv_hal.h \
+ ../sdk/lib/lvgl/src/widgets/led/../../core/../hal/../draw/lv_draw.h \
+ e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h \
+ e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\misc\lv_style.h \
+ e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\misc\lv_txt.h \
+ ../sdk/lib/lvgl/src/widgets/led/../../core/../hal/../draw/lv_img_decoder.h \
+ ../sdk/lib/lvgl/src/widgets/led/../../core/../hal/../draw/lv_img_buf.h \
+ e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\misc\lv_color.h \
+ e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\misc\lv_area.h \
+ e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\misc\lv_fs.h \
+ e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\misc\lv_types.h \
+ ../sdk/lib/lvgl/src/widgets/led/../../core/../hal/../draw/lv_img_cache.h \
+ ../sdk/lib/lvgl/src/widgets/led/../../core/../hal/../draw/lv_draw_rect.h \
+ ../sdk/lib/lvgl/src/widgets/led/../../core/../hal/../draw/sw/lv_draw_sw_gradient.h \
+ ../sdk/lib/lvgl/src/widgets/led/../../core/../hal/../draw/sw/lv_draw_sw_dither.h \
+ e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\core\lv_obj_pos.h \
+ e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\misc\lv_area.h \
+ e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\misc\lv_color.h \
+ e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\misc\lv_style.h \
+ ../sdk/lib/lvgl/src/widgets/led/../../core/../hal/../draw/lv_draw_label.h \
+ e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\misc\lv_bidi.h \
+ ../sdk/lib/lvgl/src/widgets/led/../../core/../hal/../draw/lv_draw_img.h \
+ ../sdk/lib/lvgl/src/widgets/led/../../core/../hal/../draw/lv_draw_line.h \
+ ../sdk/lib/lvgl/src/widgets/led/../../core/../hal/../draw/lv_draw_triangle.h \
+ ../sdk/lib/lvgl/src/widgets/led/../../core/../hal/../draw/lv_draw_arc.h \
+ ../sdk/lib/lvgl/src/widgets/led/../../core/../hal/../draw/lv_draw_mask.h \
+ e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\misc\lv_math.h \
+ ../sdk/lib/lvgl/src/widgets/led/../../core/../hal/../draw/lv_draw_transform.h \
+ ../sdk/lib/lvgl/src/widgets/led/../../core/../hal/../draw/lv_draw_layer.h \
+ ../sdk/lib/lvgl/src/widgets/led/../../core/../hal/../misc/lv_color.h \
+ ../sdk/lib/lvgl/src/widgets/led/../../core/../hal/../misc/lv_area.h \
+ ../sdk/lib/lvgl/src/widgets/led/../../core/../hal/../misc/lv_ll.h \
+ ../sdk/lib/lvgl/src/widgets/led/../../core/../hal/../misc/lv_timer.h \
+ e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h \
+ e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\hal\lv_hal_tick.h \
+ e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h \
+ ../sdk/lib/lvgl/src/widgets/led/../../core/../hal/lv_hal_indev.h \
+ ../sdk/lib/lvgl/src/widgets/led/../../core/../hal/../lv_conf_internal.h \
+ ../sdk/lib/lvgl/src/widgets/led/../../core/../hal/lv_hal_tick.h \
  ../sdk/lib/lvgl/src/widgets/led/../../core/lv_obj_tree.h \
  ../sdk/lib/lvgl/src/widgets/led/../../core/lv_obj_pos.h \
  ../sdk/lib/lvgl/src/widgets/led/../../core/lv_obj_scroll.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_anim.h \
+ ../sdk/lib/lvgl/src/widgets/led/../../core/../misc/lv_anim.h \
  ../sdk/lib/lvgl/src/widgets/led/../../core/lv_obj_style.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_bidi.h \
+ ../sdk/lib/lvgl/src/widgets/led/../../core/../misc/lv_bidi.h \
  ../sdk/lib/lvgl/src/widgets/led/../../core/lv_obj_style_gen.h \
  ../sdk/lib/lvgl/src/widgets/led/../../core/lv_obj_draw.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\draw\lv_draw.h \
+ ../sdk/lib/lvgl/src/widgets/led/../../core/../draw/lv_draw.h \
  ../sdk/lib/lvgl/src/widgets/led/../../core/lv_obj_class.h \
  ../sdk/lib/lvgl/src/widgets/led/../../core/lv_event.h \
  ../sdk/lib/lvgl/src/widgets/led/../../core/lv_group.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_ll.h \
+ ../sdk/lib/lvgl/src/widgets/led/../../core/../misc/lv_ll.h \
  ../sdk/lib/lvgl/src/widgets/led/../../misc/lv_assert.h \
  ../sdk/lib/lvgl/src/widgets/led/../../themes/lv_themes.h \
  ../sdk/lib/lvgl/src/widgets/led/../../themes/default/lv_theme_default.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\core\lv_theme.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h \
+ ../sdk/lib/lvgl/src/widgets/led/../../themes/default/../../core/lv_obj.h \
+ ../sdk/lib/lvgl/src/widgets/led/../../themes/default/../../core/lv_theme.h \
+ e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h \
  ../sdk/lib/lvgl/src/widgets/led/../../themes/mono/lv_theme_mono.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\core\lv_theme.h \
+ ../sdk/lib/lvgl/src/widgets/led/../../themes/mono/../../core/lv_obj.h \
+ ../sdk/lib/lvgl/src/widgets/led/../../themes/mono/../../core/lv_theme.h \
  ../sdk/lib/lvgl/src/widgets/led/../../themes/basic/lv_theme_basic.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\core\lv_theme.h
+ ../sdk/lib/lvgl/src/widgets/led/../../themes/basic/../../core/lv_obj.h \
+ ../sdk/lib/lvgl/src/widgets/led/../../themes/basic/../../core/lv_theme.h
 
 ../sdk/lib/lvgl/src/widgets/led/lv_led.h:
 
 ../sdk/lib/lvgl/src/widgets/led/../../core/lv_obj.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h:
+../sdk/lib/lvgl/src/widgets/led/../../core/../lv_conf_internal.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\lv_conf_kconfig.h:
+../sdk/lib/lvgl/src/widgets/led/../../core/../lv_conf_kconfig.h:
 
 ../sdk/lib/lvgl/lv_conf.h:
 
@@ -209,127 +212,133 @@ project_config.h:
 
 ../sdk/include/lib/heap/mtrace.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_style.h:
+../sdk/lib/lvgl/src/widgets/led/../../core/../misc/lv_style.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\font\lv_font.h:
+../sdk/lib/lvgl/src/widgets/led/../../core/../misc/../font/lv_font.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h:
+e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\font\lv_symbol_def.h:
+../sdk/lib/lvgl/src/widgets/led/../../core/../misc/../font/lv_symbol_def.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_area.h:
+e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\misc\lv_area.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h:
+e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_color.h:
+../sdk/lib/lvgl/src/widgets/led/../../core/../misc/lv_color.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_assert.h:
+../sdk/lib/lvgl/src/widgets/led/../../core/../misc/../lv_conf_internal.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_log.h:
+../sdk/lib/lvgl/src/widgets/led/../../core/../misc/lv_assert.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_types.h:
+../sdk/lib/lvgl/src/widgets/led/../../core/../misc/lv_log.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_mem.h:
+../sdk/lib/lvgl/src/widgets/led/../../core/../misc/lv_types.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_math.h:
+../sdk/lib/lvgl/src/widgets/led/../../core/../misc/lv_mem.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_area.h:
+../sdk/lib/lvgl/src/widgets/led/../../core/../misc/lv_math.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_anim.h:
+../sdk/lib/lvgl/src/widgets/led/../../core/../misc/lv_area.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_txt.h:
+../sdk/lib/lvgl/src/widgets/led/../../core/../misc/lv_anim.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_printf.h:
+../sdk/lib/lvgl/src/widgets/led/../../core/../misc/lv_txt.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_bidi.h:
+../sdk/lib/lvgl/src/widgets/led/../../core/../misc/lv_printf.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_style_gen.h:
+../sdk/lib/lvgl/src/widgets/led/../../core/../misc/lv_bidi.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_types.h:
+../sdk/lib/lvgl/src/widgets/led/../../core/../misc/lv_style_gen.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_area.h:
+../sdk/lib/lvgl/src/widgets/led/../../core/../misc/lv_types.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_color.h:
+../sdk/lib/lvgl/src/widgets/led/../../core/../misc/lv_area.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_assert.h:
+../sdk/lib/lvgl/src/widgets/led/../../core/../misc/lv_color.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\hal\lv_hal.h:
+../sdk/lib/lvgl/src/widgets/led/../../core/../misc/lv_assert.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\hal\lv_hal_disp.h:
+../sdk/lib/lvgl/src/widgets/led/../../core/../hal/lv_hal.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\hal\lv_hal.h:
+../sdk/lib/lvgl/src/widgets/led/../../core/../hal/lv_hal_disp.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\draw\lv_draw.h:
+../sdk/lib/lvgl/src/widgets/led/../../core/../hal/lv_hal.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h:
+../sdk/lib/lvgl/src/widgets/led/../../core/../hal/../draw/lv_draw.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_style.h:
+e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_txt.h:
+e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\misc\lv_style.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\draw\lv_img_decoder.h:
+e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\misc\lv_txt.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\draw\lv_img_buf.h:
+../sdk/lib/lvgl/src/widgets/led/../../core/../hal/../draw/lv_img_decoder.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_color.h:
+../sdk/lib/lvgl/src/widgets/led/../../core/../hal/../draw/lv_img_buf.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_area.h:
+e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\misc\lv_color.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_fs.h:
+e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\misc\lv_area.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_types.h:
+e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\misc\lv_fs.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\draw\lv_img_cache.h:
+e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\misc\lv_types.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\draw\lv_draw_rect.h:
+../sdk/lib/lvgl/src/widgets/led/../../core/../hal/../draw/lv_img_cache.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\draw\sw/lv_draw_sw_gradient.h:
+../sdk/lib/lvgl/src/widgets/led/../../core/../hal/../draw/lv_draw_rect.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\draw\sw/lv_draw_sw_dither.h:
+../sdk/lib/lvgl/src/widgets/led/../../core/../hal/../draw/sw/lv_draw_sw_gradient.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\core\lv_obj_pos.h:
+../sdk/lib/lvgl/src/widgets/led/../../core/../hal/../draw/sw/lv_draw_sw_dither.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_area.h:
+e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\core\lv_obj_pos.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_color.h:
+e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\misc\lv_area.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_style.h:
+e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\misc\lv_color.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\draw\lv_draw_label.h:
+e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\misc\lv_style.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_bidi.h:
+../sdk/lib/lvgl/src/widgets/led/../../core/../hal/../draw/lv_draw_label.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\draw\lv_draw_img.h:
+e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\misc\lv_bidi.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\draw\lv_draw_line.h:
+../sdk/lib/lvgl/src/widgets/led/../../core/../hal/../draw/lv_draw_img.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\draw\lv_draw_triangle.h:
+../sdk/lib/lvgl/src/widgets/led/../../core/../hal/../draw/lv_draw_line.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\draw\lv_draw_arc.h:
+../sdk/lib/lvgl/src/widgets/led/../../core/../hal/../draw/lv_draw_triangle.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\draw\lv_draw_mask.h:
+../sdk/lib/lvgl/src/widgets/led/../../core/../hal/../draw/lv_draw_arc.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_math.h:
+../sdk/lib/lvgl/src/widgets/led/../../core/../hal/../draw/lv_draw_mask.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\draw\lv_draw_transform.h:
+e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\misc\lv_math.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\draw\lv_draw_layer.h:
+../sdk/lib/lvgl/src/widgets/led/../../core/../hal/../draw/lv_draw_transform.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_color.h:
+../sdk/lib/lvgl/src/widgets/led/../../core/../hal/../draw/lv_draw_layer.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_area.h:
+../sdk/lib/lvgl/src/widgets/led/../../core/../hal/../misc/lv_color.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_ll.h:
+../sdk/lib/lvgl/src/widgets/led/../../core/../hal/../misc/lv_area.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_timer.h:
+../sdk/lib/lvgl/src/widgets/led/../../core/../hal/../misc/lv_ll.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\hal\lv_hal_tick.h:
+../sdk/lib/lvgl/src/widgets/led/../../core/../hal/../misc/lv_timer.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h:
+e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\hal\lv_hal_indev.h:
+e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\hal\lv_hal_tick.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\hal\lv_hal_tick.h:
+e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h:
+
+../sdk/lib/lvgl/src/widgets/led/../../core/../hal/lv_hal_indev.h:
+
+../sdk/lib/lvgl/src/widgets/led/../../core/../hal/../lv_conf_internal.h:
+
+../sdk/lib/lvgl/src/widgets/led/../../core/../hal/lv_hal_tick.h:
 
 ../sdk/lib/lvgl/src/widgets/led/../../core/lv_obj_tree.h:
 
@@ -337,17 +346,17 @@ e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\hal\lv_hal_tick.h:
 
 ../sdk/lib/lvgl/src/widgets/led/../../core/lv_obj_scroll.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_anim.h:
+../sdk/lib/lvgl/src/widgets/led/../../core/../misc/lv_anim.h:
 
 ../sdk/lib/lvgl/src/widgets/led/../../core/lv_obj_style.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_bidi.h:
+../sdk/lib/lvgl/src/widgets/led/../../core/../misc/lv_bidi.h:
 
 ../sdk/lib/lvgl/src/widgets/led/../../core/lv_obj_style_gen.h:
 
 ../sdk/lib/lvgl/src/widgets/led/../../core/lv_obj_draw.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\draw\lv_draw.h:
+../sdk/lib/lvgl/src/widgets/led/../../core/../draw/lv_draw.h:
 
 ../sdk/lib/lvgl/src/widgets/led/../../core/lv_obj_class.h:
 
@@ -355,7 +364,7 @@ e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\draw\lv_draw.h:
 
 ../sdk/lib/lvgl/src/widgets/led/../../core/lv_group.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_ll.h:
+../sdk/lib/lvgl/src/widgets/led/../../core/../misc/lv_ll.h:
 
 ../sdk/lib/lvgl/src/widgets/led/../../misc/lv_assert.h:
 
@@ -363,20 +372,20 @@ e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_ll.h:
 
 ../sdk/lib/lvgl/src/widgets/led/../../themes/default/lv_theme_default.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h:
+../sdk/lib/lvgl/src/widgets/led/../../themes/default/../../core/lv_obj.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\core\lv_theme.h:
+../sdk/lib/lvgl/src/widgets/led/../../themes/default/../../core/lv_theme.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h:
+e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h:
 
 ../sdk/lib/lvgl/src/widgets/led/../../themes/mono/lv_theme_mono.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h:
+../sdk/lib/lvgl/src/widgets/led/../../themes/mono/../../core/lv_obj.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\core\lv_theme.h:
+../sdk/lib/lvgl/src/widgets/led/../../themes/mono/../../core/lv_theme.h:
 
 ../sdk/lib/lvgl/src/widgets/led/../../themes/basic/lv_theme_basic.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h:
+../sdk/lib/lvgl/src/widgets/led/../../themes/basic/../../core/lv_obj.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\core\lv_theme.h:
+../sdk/lib/lvgl/src/widgets/led/../../themes/basic/../../core/lv_theme.h:

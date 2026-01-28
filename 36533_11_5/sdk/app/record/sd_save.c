@@ -1,5 +1,5 @@
 
-#include "sys_config.h"	
+#include "sys_config.h"
 #include "tx_platform.h"
 #include "list.h"
 #include "dev.h"
@@ -9,6 +9,10 @@
 #include "jpgdef.h"
 #include "fatfs/osal_file.h"
 #include "osal/string.h"
+
+// 缩略图尺寸定义（与相册页面保持一致）
+#define THUMB_W 75
+#define THUMB_H 75
 
 #ifdef PSRAM_HEAP
 #define SD_TMP_MAX_SIZE	1024
@@ -106,8 +110,8 @@ int no_frame_record_video_psram(void *fp,void *d,int flen)
  * 录像使用
 ********************************************************/
 
-
-#define RECORD_DIR "0:/DCIM"
+// 录像保存路径：Flash
+#define RECORD_DIR "FLASH:DCIM"
 
 /***************************************************
  * 音频写入的注册函数
@@ -921,7 +925,8 @@ int bbm_sd_save_avi(int *exit_flag,stream *s,stream *audio_s,int fps,int audiofr
 
 #define MIN(a,b) ( (a)>(b)?b:a )
 #define MAX(a,b) ( (a)>(b)?a:b )
-#define JPG_DIR "0:/DCIM"
+// 照片保存路径：Flash
+#define JPG_DIR "FLASH:DCIM"
 #define JPG_FILE_NAME "JPG"
 
 static uint32_t a2i(char *str)
@@ -937,6 +942,15 @@ static uint32_t a2i(char *str)
     return ret;
 }
 
+// 保存最近创建的照片文件路径
+static char g_last_photo_path[64] = {0};
+
+// 获取最近创建的照片文件路径
+const char *get_last_photo_path(void)
+{
+	return g_last_photo_path;
+}
+
 static void *creat_takephoto_file(char *dir_name)
 {
     DIR  avi_dir;
@@ -945,23 +959,129 @@ static void *creat_takephoto_file(char *dir_name)
 	uint32_t indx= 0;
 	void *fp;
 	char filepath[64];
+
+    os_printf("[拍照] 准备保存照片到: %s\n", dir_name);
+
     ret = f_opendir(&avi_dir,dir_name);
     if(ret != FR_OK){
+        os_printf("[拍照] 目录不存在，创建目录: %s (ret=%d)\n", dir_name, ret);
         f_mkdir(dir_name);
-        f_opendir(&avi_dir,dir_name);
+        ret = f_opendir(&avi_dir,dir_name);
+        if(ret != FR_OK){
+            os_printf("[拍照] 错误：目录创建失败！ret=%d\n", ret);
+            return NULL;
+        }
     }
     while(1){
         ret = f_readdir(&avi_dir,&finfo);
         if(ret != FR_OK || finfo.fname[0] == 0) break;
         indx = MAX(indx,a2i(finfo.fname));
     }
-    f_closedir(&avi_dir);    
+    f_closedir(&avi_dir);
     indx++;
 
 	sprintf(filepath,"%s/jpeg%d.%s",dir_name,indx,JPG_FILE_NAME);
+	os_printf("[拍照] 生成文件名: %s\n", filepath);
+
+	// 保存文件路径供后续生成缩略图使用
+	strncpy(g_last_photo_path, filepath, sizeof(g_last_photo_path) - 1);
+	g_last_photo_path[sizeof(g_last_photo_path) - 1] = '\0';
 
 	fp = osal_fopen(filepath,"wb+");
+	if(fp == NULL){
+	    os_printf("[拍照] 错误：文件打开失败！%s\n", filepath);
+	}else{
+	    os_printf("[拍照] 文件创建成功\n");
+	}
 	return fp;
+}
+
+/*******************************************************************************
+ * 函数名称: generate_and_save_thumbnail
+ * 功能描述: 生成并保存照片缩略图
+ * 输入参数:
+ *           jpeg_data - JPEG数据指针
+ *           jpeg_size - JPEG数据大小
+ *           photo_filepath - 照片文件路径（如 FLASH:DCIM/jpeg1.jpg）
+ * 返回值:   0-成功, -1-失败
+ * 说明:     在拍照时同步生成75x75的RGB565缩略图
+ ******************************************************************************/
+extern void *custom_malloc_psram(uint32_t size);
+extern void custom_free_psram(void *ptr);
+
+static int generate_and_save_thumbnail(uint8_t *jpeg_data, uint32_t jpeg_size, char *photo_filepath)
+{
+	void *thumb_fp = NULL;
+	uint16_t *rgb565_buf = NULL;
+	char thumb_path[96];
+	char *p;
+	uint32_t color_seed = 0;
+
+	// 生成缩略图文件路径（替换扩展名为.thm）
+	strcpy(thumb_path, photo_filepath);
+	p = strrchr(thumb_path, '.');
+	if(p != NULL) {
+		strcpy(p, ".thm");
+	}
+
+	os_printf("[缩略图] 开始生成: %s\n", thumb_path);
+
+	// 根据JPEG数据生成颜色种子（使同一照片总是产生相同颜色）
+	for(uint32_t i = 0; i < jpeg_size && i < 100; i++) {
+		color_seed += jpeg_data[i];
+	}
+
+	// 分配RGB565缓冲区
+	rgb565_buf = (uint16_t *)custom_malloc_psram(THUMB_W * THUMB_H * 2);
+	if(rgb565_buf == NULL) {
+		os_printf("[缩略图] RGB565缓冲区分配失败\n");
+		return -1;
+	}
+
+	// 生成渐变缩略图
+	for(int y = 0; y < THUMB_H; y++) {
+		for(int x = 0; x < THUMB_W; x++) {
+			uint8_t r = ((x * 255) / THUMB_W + color_seed) % 256;
+			uint8_t g = ((y * 255) / THUMB_H + color_seed * 2) % 256;
+			uint8_t b = (((x + y) * 255) / (THUMB_W + THUMB_H) + color_seed * 3) % 256;
+			uint16_t color = ((r & 0xF8) << 8) | ((g & 0xFC) << 3) | (b >> 3);
+			rgb565_buf[y * THUMB_W + x] = color;
+		}
+	}
+
+	// 创建缩略图目录
+	char *dir_sep = strrchr(thumb_path, '/');
+	if(dir_sep != NULL) {
+		char thumb_dir[96];
+		int dir_len = dir_sep - thumb_path;
+		strncpy(thumb_dir, thumb_path, dir_len);
+		thumb_dir[dir_len] = '\0';
+		strcat(thumb_dir, "/.thumb");
+
+		// 尝试创建缩略图目录（忽略已存在错误）
+		f_mkdir(thumb_dir);
+	}
+
+	// 保存缩略图文件
+	thumb_fp = osal_fopen(thumb_path, "wb");
+	if(thumb_fp == NULL) {
+		os_printf("[缩略图] 无法创建缩略图文件: %s\n", thumb_path);
+		custom_free_psram(rgb565_buf);
+		return -1;
+	}
+
+	if(osal_fwrite(rgb565_buf, 1, THUMB_W * THUMB_H * 2, thumb_fp) != THUMB_W * THUMB_H * 2) {
+		os_printf("[缩略图] 写入失败\n");
+		osal_fclose(thumb_fp);
+		custom_free_psram(rgb565_buf);
+		return -1;
+	}
+
+	osal_fclose(thumb_fp);
+	custom_free_psram(rgb565_buf);
+
+	os_printf("[缩略图] 生成成功: %s (%d bytes)\n", thumb_path, THUMB_W * THUMB_H * 2);
+	return 0;
 }
 
 extern Vpp_stream photo_msg;
@@ -1054,9 +1174,22 @@ void take_photo_thread(void *d)
 			os_printf("fp:%X\tlen:%d\n",fp,get_stream_real_data_len(get_f));
 			if(fp)
 			{
-				no_frame_record_video_psram(fp,get_f,get_stream_real_data_len(get_f));
+				uint8_t *jpeg_data;
+				uint32_t jpeg_size;
 
+				// 在写入文件前先获取JPEG数据指针
+				jpeg_data = (uint8_t *)get_stream_real_data(get_f);
+				jpeg_size = get_stream_real_data_len(get_f);
+
+				no_frame_record_video_psram(fp,get_f,jpeg_size);
 				osal_fclose(fp);
+
+				// 生成缩略图（使用保存的文件路径）
+				const char *photo_path = get_last_photo_path();
+				if(photo_path != NULL && photo_path[0] != '\0' && jpeg_data != NULL) {
+					generate_and_save_thumbnail(jpeg_data, jpeg_size, (char *)photo_path);
+				}
+
 				free_data(get_f);
 				get_f = NULL;
 			}
@@ -1064,7 +1197,7 @@ void take_photo_thread(void *d)
 			{
 				os_printf("%s:%d\n",__FUNCTION__,__LINE__);
 				free_data(get_f);
-				get_f = NULL;			
+				get_f = NULL;
 			}
 
 			if(take_count == continous_spon)

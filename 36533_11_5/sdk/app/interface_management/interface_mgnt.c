@@ -474,7 +474,7 @@ void lvgl_init(uint16_t w,uint16_t h,uint8_t rotate){
 	
 #if BBM_DEMO
 	extern void fly_demo();
-	fly_demo();
+	fly_demo();//进入demo
 
 	//  void lv_baby_display();
 	// lv_time_set();

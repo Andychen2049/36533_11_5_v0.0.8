@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(grep:*)",
+      "Bash(ls:*)",
+      "Bash(make:*)",
+      "Bash(./build.sh:*)",
+      "Bash(tee:*)",
+      "Bash(find:*)",
+      "Bash(bash:*)",
+      "Bash(csky-elfabiv2-gcc:*)",
+      "Bash(git checkout:*)",
+      "Bash(export PATH=\"/d/C-Sky/CDKRepo/Toolchain/CKV2ElfMinilib/V3.10.32/R/bin:$PATH\":*)",
+      "Bash(/d/C-Sky/CDKRepo/Toolchain/CKV2ElfMinilib/V3.10.32/R/bin/csky-elfabiv2-gcc.exe:*)",
+      "Bash(setx:*)",
+      "Bash(xargs:*)",
+      "Bash(while read f)",
+      "Bash(do basename:*)",
+      "Bash(done)",
+      "Bash(python:*)",
+      "Bash(sh:*)",
+      "Bash(1)",
+      "Bash(awk:*)",
+      "Bash(./makecode.exe:*)",
+      "Bash(makecode.exe:*)",
+      "Bash(./BuildBIN.sh:*)"
+    ]
+  }
+}

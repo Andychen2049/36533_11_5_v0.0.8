@@ -1,8 +1,8 @@
 Obj/gif_gifdec.o: ../sdk/lib/lvgl/src/libs/gif/gifdec.c \
  ../sdk/lib/lvgl/src/libs/gif/gifdec.h \
  ../sdk/lib/lvgl/src/libs/gif/../../misc/lv_fs.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\lv_conf_kconfig.h \
+ ../sdk/lib/lvgl/src/libs/gif/../../misc/../lv_conf_internal.h \
+ ../sdk/lib/lvgl/src/libs/gif/../../misc/../lv_conf_kconfig.h \
  ../sdk/lib/lvgl/lv_conf.h ../sdk/app/custom_mem/custom_mem.h \
  sys_config.h project_config.h ../sdk/include/typesdef.h \
  ../sdk/include/errno.h ../sdk/include/osal/csky/typesdef.h \
@@ -41,9 +41,9 @@ Obj/gif_gifdec.o: ../sdk/lib/lvgl/src/libs/gif/gifdec.c \
 
 ../sdk/lib/lvgl/src/libs/gif/../../misc/lv_fs.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h:
+../sdk/lib/lvgl/src/libs/gif/../../misc/../lv_conf_internal.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\lv_conf_kconfig.h:
+../sdk/lib/lvgl/src/libs/gif/../../misc/../lv_conf_kconfig.h:
 
 ../sdk/lib/lvgl/lv_conf.h:
 

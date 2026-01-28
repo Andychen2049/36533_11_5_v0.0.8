@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(make:*)",
+      "Bash(nm:*)",
+      "Bash(csky-elfabiv2-gcc:*)",
+      "Bash(ls:*)",
+      "Bash(git restore:*)"
+    ]
+  }
+}

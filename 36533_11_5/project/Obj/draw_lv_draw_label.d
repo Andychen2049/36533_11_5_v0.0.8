@@ -28,10 +28,10 @@ Obj/draw_lv_draw_label.o: ../sdk/lib/lvgl/src/draw/lv_draw_label.c \
  ../sdk/include/lib/heap/sysheap.h ../sdk/include/lib/heap/mtrace.h \
  ../sdk/lib/lvgl/src/draw/../misc/lv_style.h \
  ../sdk/lib/lvgl/src/draw/../misc/../font/lv_font.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h \
+ ../sdk/lib/lvgl/src/draw/../misc/../font/../lv_conf_internal.h \
  ../sdk/lib/lvgl/src/draw/../misc/../font/lv_symbol_def.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_area.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h \
+ ../sdk/lib/lvgl/src/draw/../misc/../font/../misc/lv_area.h \
+ ../sdk/lib/lvgl/src/draw/../misc/../font/../misc/../lv_conf_internal.h \
  ../sdk/lib/lvgl/src/draw/../misc/lv_color.h \
  ../sdk/lib/lvgl/src/draw/../misc/../lv_conf_internal.h \
  ../sdk/lib/lvgl/src/draw/../misc/lv_assert.h \
@@ -77,9 +77,9 @@ Obj/draw_lv_draw_label.o: ../sdk/lib/lvgl/src/draw/lv_draw_label.c \
  ../sdk/lib/lvgl/src/draw/../hal/../lv_conf_internal.h \
  ../sdk/lib/lvgl/src/draw/../hal/../misc/lv_area.h \
  ../sdk/lib/lvgl/src/draw/../hal/../misc/lv_timer.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\hal\lv_hal_tick.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h \
+ ../sdk/lib/lvgl/src/draw/../hal/../misc/../lv_conf_internal.h \
+ ../sdk/lib/lvgl/src/draw/../hal/../misc/../hal/lv_hal_tick.h \
+ ../sdk/lib/lvgl/src/draw/../hal/../misc/../hal/../lv_conf_internal.h \
  ../sdk/lib/lvgl/src/draw/../hal/lv_hal_tick.h \
  ../sdk/lib/lvgl/src/draw/../hal/../draw/lv_draw.h \
  ../sdk/lib/lvgl/src/draw/../hal/../misc/lv_color.h \
@@ -204,13 +204,13 @@ project_config.h:
 
 ../sdk/lib/lvgl/src/draw/../misc/../font/lv_font.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h:
+../sdk/lib/lvgl/src/draw/../misc/../font/../lv_conf_internal.h:
 
 ../sdk/lib/lvgl/src/draw/../misc/../font/lv_symbol_def.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_area.h:
+../sdk/lib/lvgl/src/draw/../misc/../font/../misc/lv_area.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h:
+../sdk/lib/lvgl/src/draw/../misc/../font/../misc/../lv_conf_internal.h:
 
 ../sdk/lib/lvgl/src/draw/../misc/lv_color.h:
 
@@ -302,11 +302,11 @@ e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h:
 
 ../sdk/lib/lvgl/src/draw/../hal/../misc/lv_timer.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h:
+../sdk/lib/lvgl/src/draw/../hal/../misc/../lv_conf_internal.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\hal\lv_hal_tick.h:
+../sdk/lib/lvgl/src/draw/../hal/../misc/../hal/lv_hal_tick.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h:
+../sdk/lib/lvgl/src/draw/../hal/../misc/../hal/../lv_conf_internal.h:
 
 ../sdk/lib/lvgl/src/draw/../hal/lv_hal_tick.h:
 

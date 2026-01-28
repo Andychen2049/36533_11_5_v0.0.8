@@ -28,7 +28,7 @@ Obj/test_demo_AT_save_photo.o: ../sdk/app/test_demo/AT_save_photo.c \
  ../sdk/include/osal/task.h ../sdk/lib/fs/fatfs/osal_file.h \
  ../sdk/lib/fs/fatfs/ff.h ../sdk/lib/fs/fatfs/integer.h \
  ../sdk/lib/fs/fatfs/ffconf.h ../sdk/app/video_app/video_app.h \
- ../sdk/include/dev.h
+ ../sdk/include/dev.h ../sdk/lib/fs/fatfs/ff.h
 
 ../sdk/include/osal/string.h:
 
@@ -131,3 +131,5 @@ project_config.h:
 ../sdk/app/video_app/video_app.h:
 
 ../sdk/include/dev.h:
+
+../sdk/lib/fs/fatfs/ff.h:

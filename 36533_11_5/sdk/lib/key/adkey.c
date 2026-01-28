@@ -135,7 +135,7 @@ static adkey_t adkey= {
 };
 
 
-
+ 
 //外部调用
 key_channel_t adkey_key = 
 {

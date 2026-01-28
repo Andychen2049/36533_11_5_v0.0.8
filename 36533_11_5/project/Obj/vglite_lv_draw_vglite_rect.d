@@ -1,8 +1,8 @@
 Obj/vglite_lv_draw_vglite_rect.o: \
  ../sdk/lib/lvgl/src/draw/nxp/vglite/lv_draw_vglite_rect.c \
  ../sdk/lib/lvgl/src/draw/nxp/vglite/lv_draw_vglite_rect.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\lv_conf_kconfig.h \
+ ../sdk/lib/lvgl/src/draw/nxp/vglite/../../../lv_conf_internal.h \
+ ../sdk/lib/lvgl/src/draw/nxp/vglite/../../../lv_conf_kconfig.h \
  ../sdk/lib/lvgl/lv_conf.h ../sdk/app/custom_mem/custom_mem.h \
  sys_config.h project_config.h ../sdk/include/typesdef.h \
  ../sdk/include/errno.h ../sdk/include/osal/csky/typesdef.h \
@@ -31,9 +31,9 @@ Obj/vglite_lv_draw_vglite_rect.o: \
 
 ../sdk/lib/lvgl/src/draw/nxp/vglite/lv_draw_vglite_rect.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h:
+../sdk/lib/lvgl/src/draw/nxp/vglite/../../../lv_conf_internal.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\lv_conf_kconfig.h:
+../sdk/lib/lvgl/src/draw/nxp/vglite/../../../lv_conf_kconfig.h:
 
 ../sdk/lib/lvgl/lv_conf.h:
 

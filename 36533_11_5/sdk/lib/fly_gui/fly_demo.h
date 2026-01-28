@@ -4,8 +4,15 @@
 #define BABY_UI_MAGICSOUND
 #define DISPLAY_DEBUGINFO_ENABLE
 //#define AUTO_POWER_OFF_ENABLE
+   
+#define FLASH_FATFS_ENABLE  0 //拍照存入flash 九宫格从flash中取出显示
 
+// 九宫格缩略图尺寸定义
+#define ALBUM_SUB_WIDTH    64   // 九宫格缩略图宽度
+#define ALBUM_SUB_HEIGHT   96   // 九宫格缩略图高度
 
+#include "lv_obj.h"
+#include "lv_img.h"
 struct lv_time {
 	uint8 lv_hour;
 	uint8 lv_min;
@@ -70,6 +77,8 @@ typedef enum _PAGE_NUM_
     PAGE_INTERCOM,
     PAGE_CAMERA,
     PAGE_ALBUM,
+    PAGE_ALBUM_9,
+    PAGE_SETTING,
     PAGE_VIDEO,
     PAGE_MUSIC,
     PAGE_GAME,
@@ -77,7 +86,7 @@ typedef enum _PAGE_NUM_
     PAGE_PWERON,
     PAGE_USB,
     PAGE_POWEROFF,
-    PAGE_MAX
+    PAGE_MAX,
 }PAGENUM;
 
 typedef enum _PURE_NUM_
@@ -158,6 +167,7 @@ typedef struct
     uint8_t pagebtn_index;
     uint8_t gametab_index;
     uint8_t settingtab_index;
+    uint8_t setting_list_index;  // 设置页面列表项索引
     uint32_t  album_filenums;
     uint32_t  album_fileindex;
     uint8_t shot_anim_times;
@@ -181,6 +191,12 @@ typedef struct
 
 
 extern camera_global_t camera_gvar;
+
+// Flash 测试函数
+int flash_test_write_read(void);
+int flash_test_save_photo_data(const uint8_t *data, uint32_t size);
+int flash_test_load_photo_data(uint8_t *data, uint32_t *size);
+
 extern lv_obj_t *ui_settNextBtn;
 extern lv_obj_t *ui_settPrevBtn;
 extern lv_obj_t *ui_gameNextBtn;
@@ -220,6 +236,16 @@ extern lv_group_t * music_group;
 extern lv_group_t * album_group;
 extern lv_group_t * game_group;
 
+//*******SCREEN:ui_homePage*******
+
+extern lv_obj_t *ui_settingPage;
+extern lv_obj_t *ui_settNextBtn;
+extern lv_obj_t *ui_settPrevBtn;
+extern lv_obj_t *ui_settTabView;
+extern lv_obj_t *ui_settTopBar;
+extern lv_obj_t *setting_items[5];  // 设置页面列表项数组
+
+
 // SCREEN:ui_homePage
 void ui_homePage_screen_init();
 void ui_event_homePage(lv_event_t * e);
@@ -230,11 +256,22 @@ extern lv_obj_t * intercomPage_btn;
 extern lv_obj_t * cameraPage_btn;
 extern lv_obj_t * settPage_btn;
 extern lv_obj_t * albumPage_btn;
+extern lv_obj_t * albumPage_9_flash_btn;  // 九宫格相册按钮
 extern lv_obj_t * gamePage_btn;
 extern lv_obj_t * musicPage_btn;
 
+// 主页面WiFi信号和电量控件
+extern lv_obj_t *ui_homeTopBar;
+extern lv_obj_t *ui_homeBatImg;
+extern lv_obj_t *ui_homeSignalPanel;
+extern lv_obj_t *ui_homeSignalLevels[4];
+extern lv_obj_t *ui_hTimeIconLabel;  // 主页面时间标签
+
 extern USR_PAGE_BTN user_pagebtn_list[6];
 
+// 开机页面
+void ui_bootPage_screen_init();
+extern lv_obj_t *ui_bootPage;
 
 // SCREEN:ui_videoPage
 void ui_videoPage_screen_init();
@@ -265,6 +302,9 @@ extern lv_obj_t *ui_iBatIconLabel;
 extern lv_obj_t *ui_intercomBatImg;
 extern lv_obj_t *ui_intercomBtmBar;
 
+// 通用确认对话框（在ui_intercomPage.c中实现）
+void create_confirm_dialog(lv_obj_t *parent, const char *message, lv_event_cb_t confirm_cb, lv_event_cb_t cancel_cb, lv_group_t *group);
+
 
 // SCREEN:ui_cameraPage
 void ui_cameraPage_screen_init();
@@ -285,7 +325,7 @@ extern lv_obj_t *ui_photoQualityLabel;
 extern lv_obj_t *ui_focusBtn;
 extern lv_obj_t *ui_focusImg;
 
-#if 0
+#if 1
 // SCREEN:ui_settingPage
 void ui_settingPage_screen_init();
 void ui_event_settPage( lv_event_t * e);
@@ -297,7 +337,9 @@ extern lv_obj_t *ui_settTopBar;
 //extern lv_obj_t *ui_sBatLabel;
 extern lv_obj_t *ui_settBatImg;
 extern lv_obj_t *ui_sTimeIconLabel;
+#endif
 
+#if 0
 // SCREEN:ui_gamePage
 void ui_gamePage_screen_init();
 void ui_event_gamePage( lv_event_t * e);
@@ -343,6 +385,20 @@ extern lv_obj_t *ui_fileFormatLabel;
 extern lv_obj_t *ui_fileNumsLabel;
 extern lv_obj_t *ui_albumPrevBtn;
 extern lv_obj_t *ui_albumNextBtn;
+
+// 九宫格相关变量
+extern lv_obj_t *ui_albumGridContainer;  // 九宫格容器
+extern lv_obj_t *ui_albumGridItems[9];   // 九宫格项目
+extern lv_obj_t *ui_albumPreviewPanel;   // 大图预览面板
+extern lv_obj_t *album_9_Panel;          // 九宫格面板容器（用于 ui_album_9_Page.c）
+extern uint8_t album_view_mode;          // 0=九宫格模式, 1=大图预览模式
+extern uint8_t album_grid_start_index;   // 当前九宫格起始索引
+extern uint8_t album_grid_focused_index;  // 九宫格当前焦点索引
+
+// 九宫格功能函数
+void ui_album_grid_refresh(void);         // 刷新九宫格显示
+void ui_album_show_preview(uint8_t index); // 显示大图预览
+void ui_album_hide_preview(void);         // 隐藏大图预览
 
 // SCREEN: ui_musicPage
 #if 0
@@ -432,11 +488,9 @@ LV_IMG_DECLARE( iconNext);
 LV_IMG_DECLARE( iconPlay); 
 LV_IMG_DECLARE( iconPause); 
 
-LV_IMG_DECLARE( iconBat0); 
-LV_IMG_DECLARE( iconBat1); 
-LV_IMG_DECLARE( iconBat2); 
-LV_IMG_DECLARE( iconBat3); 
-LV_IMG_DECLARE( iconBat4); 
+LV_IMG_DECLARE( iconBat0);
+LV_IMG_DECLARE( iconBat1);
+LV_IMG_DECLARE( iconBat2);
 
 
 LV_IMG_DECLARE( iconSdc); 
@@ -470,6 +524,10 @@ LV_FONT_DECLARE( alifangyuan28);
 
 
 extern const lv_img_dsc_t *ui_imgset_iconBat[];
+
+// 电池图标相关函数
+const lv_img_dsc_t *get_battery_icon(void);
+
 extern const lv_img_dsc_t *ui_imgset_iconGameSubImgs[];
 extern const lv_img_dsc_t *ui_imgset_iconSettSubImgs[];
 extern const lv_img_dsc_t *ui_imgset_iconHomeGame[];
@@ -482,6 +540,8 @@ extern const lv_img_dsc_t *ui_imgset_iconHomeVideo[];
 extern const lv_img_dsc_t *ui_imgset_iconFocus[];
 extern const lv_img_dsc_t *ui_imgset_iconNext[];
 extern const lv_img_dsc_t *ui_imgset_iconPrev[];
+extern const lv_img_dsc_t *ui_bootLogo[];
+extern const lv_img_dsc_t openpage;
 
 
 
@@ -544,4 +604,9 @@ extern void render_vol_level(uint8_t vol);
 
 extern void noticeAnimationStart(uint8_t tm);
 extern void noticeAnimationStop(void);
+
+// 恢复出厂设置相关函数声明
+extern int factory_reset_clear_media_files(void);    // 清除所有媒体文件
+extern void factory_reset_runtime_state(void);        // 重置运行时状态
+extern int factory_reset_execute(void);              // 执行完整恢复出厂设置
 #endif

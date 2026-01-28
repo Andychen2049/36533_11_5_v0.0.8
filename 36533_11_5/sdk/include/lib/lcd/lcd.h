@@ -8,7 +8,7 @@
 #define LCD_ROTATE                 1
 #define SCALE_DIRECT_TO_LCD        0
 #define LCD_FROM_DEC			   1
-#define LCD_SET_ROTATE_180         1
+#define LCD_SET_ROTATE_180         0
 #define LCD_THREE_BUF              1 //0
 #define LCD_33_WVGA                0
 #define LCD_VIDEO_EF               0 //1
@@ -31,8 +31,8 @@
 #define PHOTO1_W        640
 #define PHOTO1_H        360
 #else
-#define PHOTO1_W        320
-#define PHOTO1_H        240
+#define PHOTO1_W        240
+#define PHOTO1_H        320
 #endif
 
 

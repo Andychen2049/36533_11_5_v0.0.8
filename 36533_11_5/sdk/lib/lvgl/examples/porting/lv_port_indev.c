@@ -249,35 +249,38 @@ static void keypad_read(lv_indev_drv_t * indev_drv, lv_indev_data_t * data)
     if(act_key != 0) {
         data->state = LV_INDEV_STATE_PR;
 
-        #if 0
-            /*Translate the keys to LVGL control characters according to your key definitions*/
-            switch(act_key) {
-                case 1:
-                    act_key = LV_KEY_NEXT;
-                    break;
-                case 2:
-                    act_key = LV_KEY_PREV;
-                    break;
-                case 3:
-                    act_key = LV_KEY_LEFT;
-                    break;
-                case 4:
-                    act_key = LV_KEY_RIGHT;
-                    break;
-                case 5:
-                    act_key = LV_KEY_ENTER;
-                    break;
-                case 6:
-                    act_key = LV_KEY_UP;
-                    break;
-                case 7:
-                    act_key = LV_KEY_DOWN;
-                    break;			
-                case 8:
-                    act_key = LV_KEY_END;
-                    break;
-            }
-        #endif
+        /*Translate the keys to LVGL control characters according to your key definitions*/
+        // act_key是经过转换后的值(原始值-0x30)，需要映射到LVGL控制键
+        switch(act_key) {
+            case 1:  // 对应原始值0x31，可能是一个功能键
+                act_key = LV_KEY_NEXT;
+                break;
+            case 2:  // 对应原始值0x32
+                act_key = LV_KEY_PREV;
+                break;
+            case 3:  // 对应原始值0x33
+                act_key = LV_KEY_LEFT;
+                break;
+            case 4:  // 对应原始值0x34
+                act_key = LV_KEY_RIGHT;
+                break;
+            case 5:  // 对应原始值0x35 = AD_PRESS (中心确认键)
+                act_key = LV_KEY_ENTER;
+                break;
+            case 6:  // 对应原始值0x36 = AD_UP
+                act_key = LV_KEY_UP;
+                break;
+            case 7:  // 对应原始值0x37 = AD_DOWN
+                act_key = LV_KEY_DOWN;
+                break;
+            case 8:  // 对应原始值0x38
+                act_key = LV_KEY_END;
+                break;
+            default:
+                // 其他按键保持原值，或设置为0忽略
+                // act_key = act_key;  // 或者保持不变
+                break;
+        }
         last_key = act_key;
     }
     else {

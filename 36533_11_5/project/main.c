@@ -1034,7 +1034,7 @@ uint8 vcam_en()
 #else
     pmu_vcam_en();
     os_sleep_ms(1);
-#endif    
+#endif
 //    sys_reset_pending_clr();
     pmu_vcam_lc_dis();
 #ifndef VCAM_33
@@ -1048,6 +1048,16 @@ uint8 vcam_en()
     pmu_lvd_oe_en();
 #endif
     return ret;
+}
+
+// Flash初始化工作函数（文件作用域）
+static int flash_init_worker(struct os_work *work)
+{
+	os_printf("[FlashInit] 后台初始化开始...\n");
+	extern void flash_fatfs_init(void);
+	flash_fatfs_init();
+	os_printf("[FlashInit] 后台初始化完成\n");
+	return 0;
 }
 
 
@@ -1098,6 +1108,8 @@ static void sys_dbginfo_print(void)
 
 void hardware_init(uint8 vcam)
 {
+	os_printf("========== [DEBUG] hardware_init() 入口 ==========\n");
+
 	//gpio_set_val(PC_7,1);
 	//gpio_iomap_output(PC_7,GPIO_IOMAP_OUTPUT);
     if(vcam == FALSE)
@@ -1106,17 +1118,33 @@ void hardware_init(uint8 vcam)
         return;
 	}
 
+	os_printf("========== [DEBUG] hardware_init() vcam=%d ==========\n", vcam);
+
 
 
     
     //需要workqueue支持
+	os_printf("========== [DEBUG] stream_work_queue_start() 之前 ==========\n");
     stream_work_queue_start();
+	os_printf("========== [DEBUG] stream_work_queue_start() 之后 ==========\n");
 	#if KEY_MODULE_EN == 1
+	os_printf("========== [DEBUG] keyWork_init() 之前 ==========\n");
 	keyWork_init(10);
+	os_printf("========== [DEBUG] keyWork_init() 之后 ==========\n");
 	#endif
 
+	// 调试：检查 FLASHDISK_EN 宏定义
+	os_printf("========== FLASHDISK_EN = %d ==========\n", FLASHDISK_EN);
+
 #if FLASHDISK_EN
-	flash_fatfs_init();
+	os_printf("[DEBUG] Flash 文件系统初始化启动（后台方式）...\n");
+	// 使用工作队列在后台初始化Flash，不阻塞启动流程
+	static struct os_work flash_init_work;
+	OS_WORK_INIT(&flash_init_work, flash_init_worker, 0);
+	os_run_work(&flash_init_work);  // 立即执行，但不阻塞
+	os_printf("[DEBUG] Flash 文件系统初始化已交由后台处理，继续启动流程\n");
+#else
+	os_printf("[ERROR] FLASHDISK_EN 未定义！\n");
 #endif
 
 
@@ -1216,7 +1244,7 @@ void hardware_init(uint8 vcam)
 
 #if LCD_EN
 	void lvgl_init(uint16_t w,uint16_t h,uint8_t rotate);
-	lvgl_init(w,h,rotate);
+	lvgl_init(w,h,rotate);//进去interface_mgnt.c的入口lv_page_init();
 #endif
 
 
@@ -1355,10 +1383,13 @@ int main(void)
         system_reboot_normal_mode();
     } else {
         sys_network_init();
+	os_printf("========== [DEBUG] sys_network_init() 完成 ==========\n");
         //dsleep_test_init();
         //udp_kalive_init("192.168.1.100", 60002, SYSTEM_SLEEP_TYPE_SRAM_WIFI, NULL);
 #if 1
+	os_printf("========== [DEBUG] 准备调用 hardware_init(vcam=%d) ==========\n", vcam);
         hardware_init(vcam);
+	os_printf("========== [DEBUG] hardware_init() 完成 ==========\n");
 #endif
 
 #ifdef CONFIG_SLEEP

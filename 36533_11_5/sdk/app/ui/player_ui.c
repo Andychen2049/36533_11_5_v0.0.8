@@ -725,7 +725,8 @@ static void enter_player_ui(lv_event_t * e)
     enable_stream(ui_s->decode_s,1);
 
 #if 0
-    ui_s->avi_s = newavi_player2_init(S_NEWAVI,"0:DCIM/AVI1.avi");
+    // 修改：使用Flash路径（虽然此代码被注释，但保持一致性）
+    ui_s->avi_s = newavi_player2_init(S_NEWAVI,"FLASH:DCIM/AVI1.avi");
     if(ui_s->avi_s)
     {
         streamSrc_bind_streamDest(ui_s->avi_s,S_NEWPLAYER);

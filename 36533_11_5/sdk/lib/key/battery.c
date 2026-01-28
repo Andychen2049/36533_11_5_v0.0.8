@@ -9,7 +9,7 @@
 #if (BAT_ADC_IO!=255)
 
 #define BAT_ADC_DATA_NUM   10
-#define MAX_BAT_LEV     5
+#define MAX_BAT_LEV     3
 
 static uint16_t batAdcFilterTable[BAT_ADC_DATA_NUM];
 
@@ -18,24 +18,19 @@ struct hgadc_v0 *bat_adc ;
 static uint8_t battery_level =0;
 
 
-// 1.5/2.5 = 0.6 
-// 1/2 = 0.5 
+// 1.5/2.5 = 0.6
+// 1/2 = 0.5
 
 const uint16_t batterylvTable[MAX_BAT_LEV+1]=
 {
 #if 1
-
-    2500, // 3.3V    bat1
-    2650, // 3.5V    bat2
-    2800, // 3.7v	 bat3
-    3030, // 4.0v	 bat4
-    3185, //4.2V	 bat5
+    2500, // 3.3V    bat0 (低电量)
+    2800, // 3.7V    bat1 (中电量)
+    3185, // 4.2V    bat2 (满电量)
     0xffff,
 #else
     2730, // 3.0V *0.6 = 1.8
-    3003, // 3.3V *0.6 = 1.98
     3276, // 3.6 *0.6 = 2.16
-    3640, // 4.0V*0.6 = 2.4
     3822, //4.2V* 0.6 = 2.52
     0xffff,
 #endif
@@ -210,6 +205,6 @@ void bat_det_init(void)
 }
 uint8_t get_batlevel(void)
 {
-    return 4;
+    return 3;
 }
 #endif

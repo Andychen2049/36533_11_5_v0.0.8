@@ -99,7 +99,7 @@ void stream_write_h264_thread2(void *d){
 	struct data_structure *get_f = NULL;
 	uint32 flen;
 	uint32_t cnt = 0;;
-	fp = create_video_file("0:/DCIM");
+	fp = create_video_file("FLASH:DCIM");  // 修改：使用Flash路径
 	uint32_t timeout = 0;
 	while(fp)
 	{

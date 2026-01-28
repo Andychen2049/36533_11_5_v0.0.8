@@ -3,8 +3,8 @@ Obj/sw_lv_draw_sw_dither.o: \
  ../sdk/lib/lvgl/src/draw/sw/lv_draw_sw_dither.h \
  ../sdk/lib/lvgl/src/draw/sw/../../core/lv_obj_pos.h \
  ../sdk/lib/lvgl/src/draw/sw/../../core/../misc/lv_area.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\lv_conf_kconfig.h \
+ ../sdk/lib/lvgl/src/draw/sw/../../core/../misc/../lv_conf_internal.h \
+ ../sdk/lib/lvgl/src/draw/sw/../../core/../misc/../lv_conf_kconfig.h \
  ../sdk/lib/lvgl/lv_conf.h ../sdk/app/custom_mem/custom_mem.h \
  sys_config.h project_config.h ../sdk/include/typesdef.h \
  ../sdk/include/errno.h ../sdk/include/osal/csky/typesdef.h \
@@ -40,9 +40,9 @@ Obj/sw_lv_draw_sw_dither.o: \
  ../sdk/lib/lvgl/src/draw/sw/../../misc/lv_math.h \
  ../sdk/lib/lvgl/src/draw/sw/../../misc/lv_style.h \
  ../sdk/lib/lvgl/src/draw/sw/../../misc/../font/lv_font.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h \
+ ../sdk/lib/lvgl/src/draw/sw/../../misc/../font/../lv_conf_internal.h \
  ../sdk/lib/lvgl/src/draw/sw/../../misc/../font/lv_symbol_def.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_area.h \
+ ../sdk/lib/lvgl/src/draw/sw/../../misc/../font/../misc/lv_area.h \
  ../sdk/lib/lvgl/src/draw/sw/../../misc/lv_color.h \
  ../sdk/lib/lvgl/src/draw/sw/../../misc/lv_area.h \
  ../sdk/lib/lvgl/src/draw/sw/../../misc/lv_anim.h \
@@ -57,9 +57,9 @@ Obj/sw_lv_draw_sw_dither.o: \
 
 ../sdk/lib/lvgl/src/draw/sw/../../core/../misc/lv_area.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h:
+../sdk/lib/lvgl/src/draw/sw/../../core/../misc/../lv_conf_internal.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\lv_conf_kconfig.h:
+../sdk/lib/lvgl/src/draw/sw/../../core/../misc/../lv_conf_kconfig.h:
 
 ../sdk/lib/lvgl/lv_conf.h:
 
@@ -167,11 +167,11 @@ project_config.h:
 
 ../sdk/lib/lvgl/src/draw/sw/../../misc/../font/lv_font.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h:
+../sdk/lib/lvgl/src/draw/sw/../../misc/../font/../lv_conf_internal.h:
 
 ../sdk/lib/lvgl/src/draw/sw/../../misc/../font/lv_symbol_def.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_area.h:
+../sdk/lib/lvgl/src/draw/sw/../../misc/../font/../misc/lv_area.h:
 
 ../sdk/lib/lvgl/src/draw/sw/../../misc/lv_color.h:
 

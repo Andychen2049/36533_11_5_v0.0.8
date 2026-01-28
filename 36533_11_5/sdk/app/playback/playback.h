@@ -32,6 +32,7 @@ void free_album_list(void);
 void print_album_list(void);
 void album_next_file(void);
 void album_prev_file(void);
+void delete_selected_file(void);
 
 extern file_info *ablumlist; 
 

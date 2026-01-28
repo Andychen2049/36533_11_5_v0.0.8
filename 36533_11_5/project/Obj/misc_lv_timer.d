@@ -36,7 +36,7 @@ Obj/misc_lv_timer.o: ../sdk/lib/lvgl/src/misc/lv_timer.c \
  ../sdk/lib/lvgl/src/misc/../draw/../lv_conf_internal.h \
  ../sdk/lib/lvgl/src/misc/../draw/lv_img_buf.h \
  ../sdk/lib/lvgl/src/misc/../draw/../misc/lv_color.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h \
+ ../sdk/lib/lvgl/src/misc/../draw/../misc/../lv_conf_internal.h \
  ../sdk/lib/lvgl/src/misc/../draw/../misc/lv_assert.h \
  ../sdk/lib/lvgl/src/misc/../draw/../misc/lv_math.h \
  ../sdk/lib/lvgl/src/misc/../draw/../misc/lv_types.h \
@@ -166,7 +166,7 @@ project_config.h:
 
 ../sdk/lib/lvgl/src/misc/../draw/../misc/lv_color.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h:
+../sdk/lib/lvgl/src/misc/../draw/../misc/../lv_conf_internal.h:
 
 ../sdk/lib/lvgl/src/misc/../draw/../misc/lv_assert.h:
 

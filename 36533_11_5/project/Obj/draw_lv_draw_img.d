@@ -40,9 +40,9 @@ Obj/draw_lv_draw_img.o: ../sdk/lib/lvgl/src/draw/lv_draw_img.c \
  ../sdk/lib/lvgl/src/draw/../misc/lv_types.h \
  ../sdk/lib/lvgl/src/draw/../misc/lv_style.h \
  ../sdk/lib/lvgl/src/draw/../misc/../font/lv_font.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h \
+ ../sdk/lib/lvgl/src/draw/../misc/../font/../lv_conf_internal.h \
  ../sdk/lib/lvgl/src/draw/../misc/../font/lv_symbol_def.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_area.h \
+ ../sdk/lib/lvgl/src/draw/../misc/../font/../misc/lv_area.h \
  ../sdk/lib/lvgl/src/draw/../misc/lv_color.h \
  ../sdk/lib/lvgl/src/draw/../misc/lv_area.h \
  ../sdk/lib/lvgl/src/draw/../misc/lv_anim.h \
@@ -58,33 +58,33 @@ Obj/draw_lv_draw_img.o: ../sdk/lib/lvgl/src/draw/lv_draw_img.c \
  ../sdk/lib/lvgl/src/draw/../hal/../lv_conf_internal.h \
  ../sdk/lib/lvgl/src/draw/../hal/../misc/lv_area.h \
  ../sdk/lib/lvgl/src/draw/../hal/../misc/lv_timer.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\hal\lv_hal_tick.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h \
+ ../sdk/lib/lvgl/src/draw/../hal/../misc/../lv_conf_internal.h \
+ ../sdk/lib/lvgl/src/draw/../hal/../misc/../hal/lv_hal_tick.h \
+ ../sdk/lib/lvgl/src/draw/../hal/../misc/../hal/../lv_conf_internal.h \
  ../sdk/lib/lvgl/src/draw/../hal/lv_hal_tick.h \
  ../sdk/lib/lvgl/src/draw/../hal/../draw/lv_draw.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_style.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_txt.h \
+ ../sdk/lib/lvgl/src/draw/../hal/../draw/../lv_conf_internal.h \
+ ../sdk/lib/lvgl/src/draw/../hal/../draw/../misc/lv_style.h \
+ ../sdk/lib/lvgl/src/draw/../hal/../draw/../misc/lv_txt.h \
  ../sdk/lib/lvgl/src/draw/../hal/../draw/lv_img_decoder.h \
  ../sdk/lib/lvgl/src/draw/../hal/../draw/lv_img_cache.h \
  ../sdk/lib/lvgl/src/draw/../hal/../draw/lv_draw_rect.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_color.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_area.h \
+ ../sdk/lib/lvgl/src/draw/../hal/../draw/../misc/lv_color.h \
+ ../sdk/lib/lvgl/src/draw/../hal/../draw/../misc/lv_area.h \
  ../sdk/lib/lvgl/src/draw/../hal/../draw/sw/lv_draw_sw_gradient.h \
  ../sdk/lib/lvgl/src/draw/../hal/../draw/sw/lv_draw_sw_dither.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\core\lv_obj_pos.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_area.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_color.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_style.h \
+ ../sdk/lib/lvgl/src/draw/../hal/../draw/sw/../../core/lv_obj_pos.h \
+ ../sdk/lib/lvgl/src/draw/../hal/../draw/sw/../../core/../misc/lv_area.h \
+ ../sdk/lib/lvgl/src/draw/../hal/../draw/sw/../../misc/lv_color.h \
+ ../sdk/lib/lvgl/src/draw/../hal/../draw/sw/../../misc/lv_style.h \
  ../sdk/lib/lvgl/src/draw/../hal/../draw/lv_draw_label.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_bidi.h \
+ ../sdk/lib/lvgl/src/draw/../hal/../draw/../misc/lv_bidi.h \
  ../sdk/lib/lvgl/src/draw/../hal/../draw/lv_draw_img.h \
  ../sdk/lib/lvgl/src/draw/../hal/../draw/lv_draw_line.h \
  ../sdk/lib/lvgl/src/draw/../hal/../draw/lv_draw_triangle.h \
  ../sdk/lib/lvgl/src/draw/../hal/../draw/lv_draw_arc.h \
  ../sdk/lib/lvgl/src/draw/../hal/../draw/lv_draw_mask.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_math.h \
+ ../sdk/lib/lvgl/src/draw/../hal/../draw/../misc/lv_math.h \
  ../sdk/lib/lvgl/src/draw/../hal/../draw/lv_draw_transform.h \
  ../sdk/lib/lvgl/src/draw/../hal/../draw/lv_draw_layer.h \
  ../sdk/lib/lvgl/src/draw/../hal/../misc/lv_color.h \
@@ -235,11 +235,11 @@ project_config.h:
 
 ../sdk/lib/lvgl/src/draw/../misc/../font/lv_font.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h:
+../sdk/lib/lvgl/src/draw/../misc/../font/../lv_conf_internal.h:
 
 ../sdk/lib/lvgl/src/draw/../misc/../font/lv_symbol_def.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_area.h:
+../sdk/lib/lvgl/src/draw/../misc/../font/../misc/lv_area.h:
 
 ../sdk/lib/lvgl/src/draw/../misc/lv_color.h:
 
@@ -271,21 +271,21 @@ e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_area.h:
 
 ../sdk/lib/lvgl/src/draw/../hal/../misc/lv_timer.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h:
+../sdk/lib/lvgl/src/draw/../hal/../misc/../lv_conf_internal.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\hal\lv_hal_tick.h:
+../sdk/lib/lvgl/src/draw/../hal/../misc/../hal/lv_hal_tick.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h:
+../sdk/lib/lvgl/src/draw/../hal/../misc/../hal/../lv_conf_internal.h:
 
 ../sdk/lib/lvgl/src/draw/../hal/lv_hal_tick.h:
 
 ../sdk/lib/lvgl/src/draw/../hal/../draw/lv_draw.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h:
+../sdk/lib/lvgl/src/draw/../hal/../draw/../lv_conf_internal.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_style.h:
+../sdk/lib/lvgl/src/draw/../hal/../draw/../misc/lv_style.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_txt.h:
+../sdk/lib/lvgl/src/draw/../hal/../draw/../misc/lv_txt.h:
 
 ../sdk/lib/lvgl/src/draw/../hal/../draw/lv_img_decoder.h:
 
@@ -293,25 +293,25 @@ e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_txt.h:
 
 ../sdk/lib/lvgl/src/draw/../hal/../draw/lv_draw_rect.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_color.h:
+../sdk/lib/lvgl/src/draw/../hal/../draw/../misc/lv_color.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_area.h:
+../sdk/lib/lvgl/src/draw/../hal/../draw/../misc/lv_area.h:
 
 ../sdk/lib/lvgl/src/draw/../hal/../draw/sw/lv_draw_sw_gradient.h:
 
 ../sdk/lib/lvgl/src/draw/../hal/../draw/sw/lv_draw_sw_dither.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\core\lv_obj_pos.h:
+../sdk/lib/lvgl/src/draw/../hal/../draw/sw/../../core/lv_obj_pos.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_area.h:
+../sdk/lib/lvgl/src/draw/../hal/../draw/sw/../../core/../misc/lv_area.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_color.h:
+../sdk/lib/lvgl/src/draw/../hal/../draw/sw/../../misc/lv_color.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_style.h:
+../sdk/lib/lvgl/src/draw/../hal/../draw/sw/../../misc/lv_style.h:
 
 ../sdk/lib/lvgl/src/draw/../hal/../draw/lv_draw_label.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_bidi.h:
+../sdk/lib/lvgl/src/draw/../hal/../draw/../misc/lv_bidi.h:
 
 ../sdk/lib/lvgl/src/draw/../hal/../draw/lv_draw_img.h:
 
@@ -323,7 +323,7 @@ e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_bidi.h:
 
 ../sdk/lib/lvgl/src/draw/../hal/../draw/lv_draw_mask.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_math.h:
+../sdk/lib/lvgl/src/draw/../hal/../draw/../misc/lv_math.h:
 
 ../sdk/lib/lvgl/src/draw/../hal/../draw/lv_draw_transform.h:
 

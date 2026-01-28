@@ -53,7 +53,7 @@ const uint8_t ui_language_switch[Language_MAX][LANGUAGE_STR_MAX+1][128]={
 		"Frequency",
 		"Cyclic Record",
 		"Screen Savers",
-		"Auto Power Off",
+		"Luminance",
 	    "",
 	},
 	
@@ -108,7 +108,7 @@ const uint8_t ui_language_switch[Language_MAX][LANGUAGE_STR_MAX+1][128]={
 		"光源频率",
 		"循环录像",
 		"屏幕保护",
-		"自动关机",
+		"光度",
 	    "",
 	},	
 };

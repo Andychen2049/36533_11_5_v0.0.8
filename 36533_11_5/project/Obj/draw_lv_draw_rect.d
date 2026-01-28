@@ -28,10 +28,10 @@ Obj/draw_lv_draw_rect.o: ../sdk/lib/lvgl/src/draw/lv_draw_rect.c \
  ../sdk/include/lib/heap/sysheap.h ../sdk/include/lib/heap/mtrace.h \
  ../sdk/lib/lvgl/src/draw/../misc/lv_style.h \
  ../sdk/lib/lvgl/src/draw/../misc/../font/lv_font.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h \
+ ../sdk/lib/lvgl/src/draw/../misc/../font/../lv_conf_internal.h \
  ../sdk/lib/lvgl/src/draw/../misc/../font/lv_symbol_def.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_area.h \
- e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h \
+ ../sdk/lib/lvgl/src/draw/../misc/../font/../misc/lv_area.h \
+ ../sdk/lib/lvgl/src/draw/../misc/../font/../misc/../lv_conf_internal.h \
  ../sdk/lib/lvgl/src/draw/../misc/lv_color.h \
  ../sdk/lib/lvgl/src/draw/../misc/../lv_conf_internal.h \
  ../sdk/lib/lvgl/src/draw/../misc/lv_assert.h \
@@ -168,13 +168,13 @@ project_config.h:
 
 ../sdk/lib/lvgl/src/draw/../misc/../font/lv_font.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h:
+../sdk/lib/lvgl/src/draw/../misc/../font/../lv_conf_internal.h:
 
 ../sdk/lib/lvgl/src/draw/../misc/../font/lv_symbol_def.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\misc\lv_area.h:
+../sdk/lib/lvgl/src/draw/../misc/../font/../misc/lv_area.h:
 
-e:\36533_11_5\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h:
+../sdk/lib/lvgl/src/draw/../misc/../font/../misc/../lv_conf_internal.h:
 
 ../sdk/lib/lvgl/src/draw/../misc/lv_color.h:
 

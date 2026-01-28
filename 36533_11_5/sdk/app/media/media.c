@@ -8,8 +8,10 @@
 #define MIN(a,b) ( (a)>(b)?b:a )
 #define MAX(a,b) ( (a)>(b)?a:b )
 #define JPG_FILE_NAME "JPG"
-#define JPG_DIR "0:/DCIM"
-#define VIDEO_DIR "0:/VIDEO"
+// 照片保存路径：Flash
+#define JPG_DIR "FLASH:DCIM"
+// 视频保存路径：Flash
+#define VIDEO_DIR "FLASH:VIDEO"
 #define VIDEO_FILE_NAME "AVI"
 
 

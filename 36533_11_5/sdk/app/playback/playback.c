@@ -20,6 +20,7 @@
 #include "osal/task.h"
 #include "playback.h"
 #include "lib/lcd/lcd.h"
+#include "fly_demo.h"
 #define WEBFILE_NODE_LEN 1400
 
 extern uint8 psram_ybuf_src[IMAGE_H*IMAGE_W+IMAGE_H*IMAGE_W/2];
@@ -191,19 +192,113 @@ void album_prev_file(void) {
     printf("current selected file=%s\n", album_cur_selected->name);
 }
 
+uint8_t reverse_flag = 0;
+// （next方向）搜索9个文件
+int album_search_next_9(FileNode **result,FileNode *cur_node,int isfirst_search) {
+       FileNode *cur=NULL;
+
+	if (!cur_node || !result) {
+        return 0;
+    }
+	
+	if(isfirst_search)
+	{
+		cur = cur_node;  // 从下一个文件开始
+	}
+	else
+		cur = cur_node->next;  // 从下一个文件开始
+
+    
+    int count = 0;
+    int index = 8;
+    // 最多找9个文件，直到链表尾部
+
+    while (count < 9 && cur ) {
+		if (reverse_flag)
+		{
+			result[index] = cur;
+			index--;
+		}else
+		{
+			result[count] = cur;
+        	
+		}
+		count++;
+        
+        
+        // 如果到达尾部，停止搜索
+        if (cur == album_list_tail) {
+            break;
+        }
+        
+        cur = cur->next;
+    }
+   // album_cur_selected == cur;
+
+    return count;
+}
+
+// （prev方向）搜索num个文件
+int album_search_prev_9(FileNode **result,FileNode *cur_node,int isfirst_search ,int num) {
+    FileNode *cur = NULL;
+
+	if (!cur_node || !result) {
+		printf("album_search_prev_9 err return\r\n");
+        return 0;
+    }
+
+	if(isfirst_search)
+	{
+		cur = cur_node;  // 从下一个文件开始
+	}
+	else
+	{
+		 cur= cur_node->prev;  // 从上一个文件开始
+	}
+    
+
+    int count = 0;
+    
+    // 最多找num个文件，直到链表头部
+    while (count < num && cur) {
+        result[count] = cur;
+        count++;
+        
+        // 如果到达头部，停止搜索
+        if (cur == album_list_head) {
+            break;
+        }
+        
+        cur = cur->prev;
+    }
+//    album_cur_selected == cur;
+
+    return count;
+}
+
+
+
+
+
+
 void delete_selected_file(void) {
 	char fullpath[128];
 
     if (!album_cur_selected)
-	 return;
+	 return 1;
 
-	sprintf(fullpath,"%s%s","0:DCIM/",album_cur_selected->name);
+	sprintf(fullpath,"%s%s","FLASH:DCIM/",album_cur_selected->name);
 
+	#if FLASH_FATFS_ENABLE
+		sprintf(fullpath,"%s%s","FLASH:/MSG/",album_cur_selected->name);
+	#else
+		sprintf(fullpath,"%s%s","0:DCIM/",album_cur_selected->name);
+	#endif
 	//if (f_unlink(album_cur_selected->name) != FR_OK) 
 	if(f_unlink(fullpath) != FR_OK)
 	{
 		printf("delete fail %s\n", album_cur_selected->name);
-		return;
+		return 2;
 	}
 
 	printf("file deleted %s\n", album_cur_selected->name);
@@ -227,11 +322,13 @@ void delete_selected_file(void) {
 
 	custom_free_psram(to_delete);
 
-	if (album_cur_selected)
+	if(album_cur_selected){
 		printf("new selected :%s\n", album_cur_selected->name);
-	else
+		return 0;}
+	else{
 		printf("list empty\n");
-}
+		return 3;}
+	}
 
 
 
@@ -241,26 +338,32 @@ int scan_album_files() {
     DIR album_dir;
 	FILINFO finfo;
 	FRESULT ret;
-
-
+	#if FLASH_FATFS_ENABLE
+	ret = f_opendir(&album_dir,"FLASH:/MSG");
+	#else
     // dir
-	ret = f_opendir(&album_dir,"0:/DCIM");
-
+	// 相册扫描路径：Flash（项目无SD卡，所有照片保存在Flash）
+	ret = f_opendir(&album_dir,"FLASH:DCIM");
+	#endif
 	if(ret!=FR_OK)
 	{
+		printf("[相册] 错误：无法打开目录！ret=%d\n", ret);
 		return 0;
 	}
-	printf("## scan_album_files \n");
+	printf("[相册] 开始扫描 FLASH:DCIM 目录\n");
 	
     while(1){
         
 		ret = f_readdir(&album_dir,&finfo);
         if(ret != FR_OK || finfo.fname[0] == 0)
 		 break;
-		printf("## ret =%d \n",ret);
-		
+		printf("[相册] 找到文件: %s\n", finfo.fname);
+
+		// 修改：文件名格式改为匹配大写"JPEG"
+		// 实际文件名格式：JPEG6334.jpg (大写JPEG开头，来自bbm_take_photo函数)
 		if(arrary_compare((uint8 *)finfo.fname,"JPEG",4))
 		{
+			printf("[相册] 检测到JPEG照片: %s\n", finfo.fname);
 			#if 1 //  双链表
 			add_to_albumlist(finfo.fname,FT_JPEG);
 			#else//  动态数组
@@ -286,6 +389,7 @@ int scan_album_files() {
 		}
     }
     f_closedir(&album_dir);
+    printf("[相册] 扫描完成，共找到 %d 个媒体文件\n", num_files);
     //custom_free_psram(filelist);
 	return num_files;
 }
@@ -306,7 +410,13 @@ void album_file_preview(uint8_t* file_name , uint8_t type)
 		
 }
 
+void album_file_small_preview(uint8_t* file_name , uint8_t type)
+{
 
+	//global_avi_exit = 1;
+	jpeg_photo_explain(file_name,ALBUM_SUB_WIDTH,ALBUM_SUB_HEIGHT);
+		
+}
 
 void jpeg_file_get(uint8* photo_name,uint32 reset,char* file)
 {
@@ -324,8 +434,11 @@ void jpeg_file_get(uint8* photo_name,uint32 reset,char* file)
 	if(reset == 1){
 		num_cal = 0;
 	}
- 
-	ret = f_opendir(&avi_dir,"0:/DCIM");
+
+	// 修改：将JPEG文件获取路径从SD卡改为Flash
+	// 原路径：f_opendir(&avi_dir,"0:/DCIM")
+	// 新路径：f_opendir(&avi_dir,"FLASH:DCIM") - 注意：FLASH:后面没有斜杠
+	ret = f_opendir(&avi_dir,"FLASH:DCIM");
 
 	if(ret!=FR_OK)
 	{
@@ -346,7 +459,7 @@ void jpeg_file_get(uint8* photo_name,uint32 reset,char* file)
 		return;
 	}
 	file_num = (num_cal % cal);
-	ret = f_opendir(&avi_dir,"0:/DCIM");
+	ret = f_opendir(&avi_dir,"FLASH:DCIM");  // 修正：移除多余斜杠，保持路径一致
 	cal = 0;
     while(1){
         ret = f_readdir(&avi_dir,&finfo);
