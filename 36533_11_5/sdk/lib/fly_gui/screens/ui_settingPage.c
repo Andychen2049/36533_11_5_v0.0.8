@@ -38,6 +38,12 @@ static lv_obj_t *g_language_options[2] = {NULL, NULL};  // 两个语言选项按
 static uint8_t g_language_dialog_showing = 0;
 static uint8_t g_language_option_index = 0;  // 0=English, 1=Chinese
 
+// ============================================================================
+// 函数前置声明
+// ============================================================================
+static void remove_menu_items_from_group(void);
+static void add_menu_items_to_group(void);
+
 // 音量调节对话框全局变量
 static lv_obj_t *g_volume_dialog = NULL;
 static lv_obj_t *g_volume_icon_label = NULL;  // 音量图标标签
@@ -584,7 +590,7 @@ static void remove_menu_items_from_group(void)
         {
             if(setting_items[i] != NULL)
             {
-                lv_group_remove_obj(setting_group, setting_items[i]);
+                lv_group_remove_obj(setting_items[i]);
             }
         }
         os_printf("【SettingGroup】菜单项已从输入组移除\r\n");
@@ -1056,18 +1062,18 @@ void ui_event_settingPage(lv_event_t *e)
                         os_printf("【SettingPage】触发：自动关机设置\r\n");
                         show_autooff_dialog();
                         break;
-                    case 2: // 声音
-                        os_printf("【SettingPage】触发：声音设置\r\n");
-                        show_volume_dialog();
+                    case 2: // 固件版本
+                        os_printf("【SettingPage】触发：版本信息\r\n");
+                        show_version_dialog();
                         break;
                     case 3: // 恢复出厂设置
                         os_printf("【SettingPage】触发：恢复出厂设置\r\n");
                         // 显示恢复出厂设置确认对话框
                         show_factory_reset_dialog();
                         break;
-                    case 4: // 版本信息
-                        os_printf("【SettingPage】触发：版本信息\r\n");
-                        show_version_dialog();
+                    case 4: // 音量
+                        os_printf("【SettingPage】触发：音量设置\r\n");
+                        show_volume_dialog();
                         break;
                     default:
                         os_printf("【SettingPage】未知项索引: %d\r\n", item_idx);
@@ -1202,18 +1208,18 @@ void ui_settingPage_screen_init(void)
     const lv_img_dsc_t *setting_icons[] = {
         &iconMenuLanguage,  // 语言
         &iconMenuSoff,      // 光度
-        &iconMenuVolume,    // 音量
+        &iconMenuVersion,   // 固件版本
         &iconMenuFormat,    // 恢复出厂设置
-        &iconMenuVersion    // 固件版本
+        &iconMenuVolume     // 音量
     };
 
     // 菜单项文本索引（对应 ui_language_switch 数组）
     const int setting_text_indices[] = {
         LANGUAGE_STR,       // 语言
         XN_AUTOOFF_STR,     // 光度（原"亮度"，但字体无"亮"字）
-        XN_VOLUME_STR,      // 音量
+        XN_VERSION_STR,     // 固件版本
         XN_DEFAULTSET_STR,  // 恢复出厂
-        XN_VERSION_STR      // 固件版本
+        XN_VOLUME_STR       // 音量
     };
 
     // 注意：list_container 已经在上面创建并定位好了
@@ -1267,12 +1273,12 @@ void ui_settingPage_screen_init(void)
             lv_obj_set_size(icon, 17, 24);
         else if(i == 1)  // iconMenuSoff - 光度图标
             lv_obj_set_size(icon, 25, 26);
-        else if(i == 2)  // iconMenuVolume - 音量图标
+        else if(i == 2)  // iconMenuVersion - 固件版本图标
+            lv_obj_set_size(icon, 24, 24);
+        else if(i == 3)  // iconMenuFormat - 恢复出厂设置图标
+            lv_obj_set_size(icon, 24, 24);
+        else if(i == 4)  // iconMenuVolume - 音量图标
             lv_obj_set_size(icon, 25, 25);
-        else if(i == 3)  // iconMenuFormat - 恢复出厂设置图标（强制缩小显示）
-            lv_obj_set_size(icon, 24, 24);
-        else if(i == 4)  // iconMenuVersion - 固件版本图标（强制缩小显示）
-            lv_obj_set_size(icon, 24, 24);
         else
             lv_obj_set_size(icon, 24, 24);
 

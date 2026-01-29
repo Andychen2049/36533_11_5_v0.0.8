@@ -44,13 +44,13 @@ Obj/bmp_lv_bmp.o: ../sdk/lib/lvgl/src/libs/bmp/lv_bmp.c \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/hal/../draw/lv_draw.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/hal/../draw/../lv_conf_internal.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/hal/../draw/../misc/lv_style.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\font\lv_font.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\font\lv_symbol_def.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\misc\lv_area.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\font\lv_font.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\font\lv_symbol_def.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\misc\lv_area.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/hal/../draw/../misc/lv_color.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/hal/../draw/../misc/lv_assert.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/hal/../draw/../misc/lv_log.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/hal/../draw/../misc/lv_mem.h \
@@ -73,10 +73,10 @@ Obj/bmp_lv_bmp.o: ../sdk/lib/lvgl/src/libs/bmp/lv_bmp.c \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/hal/../draw/lv_draw_rect.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/hal/../draw/sw/lv_draw_sw_gradient.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/hal/../draw/sw/lv_draw_sw_dither.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\core\lv_obj_pos.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\misc\lv_area.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\misc\lv_color.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\misc\lv_style.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\core\lv_obj_pos.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\misc\lv_area.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\misc\lv_color.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\misc\lv_style.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/hal/../draw/lv_draw_label.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/hal/../draw/../misc/lv_bidi.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/hal/../draw/lv_draw_img.h \
@@ -130,10 +130,10 @@ Obj/bmp_lv_bmp.o: ../sdk/lib/lvgl/src/libs/bmp/lv_bmp.c \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/font/lv_font.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/animimg/lv_animimg.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/animimg/../img/lv_img.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\misc\lv_fs.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\draw\lv_draw.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\misc\lv_fs.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\draw\lv_draw.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/arc/lv_arc.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/arc/../../lv_conf_internal.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/arc/../../core/lv_obj.h \
@@ -142,97 +142,97 @@ Obj/bmp_lv_bmp.o: ../sdk/lib/lvgl/src/libs/bmp/lv_bmp.c \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/bar/../../core/lv_obj.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/bar/../../misc/lv_anim.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/bar/../label/lv_label.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\font\lv_font.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\font\lv_symbol_def.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\misc\lv_txt.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\draw\lv_draw.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\font\lv_font.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\font\lv_symbol_def.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\misc\lv_txt.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\draw\lv_draw.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/btn/lv_btn.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/btn/../../lv_conf_internal.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/btn/../../core/lv_obj.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/btnmatrix/lv_btnmatrix.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/calendar/lv_calendar.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/calendar/../btnmatrix/lv_btnmatrix.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/calendar/lv_calendar_header_arrow.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/calendar/lv_calendar_header_dropdown.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/canvas/lv_canvas.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/canvas/../img/lv_img.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\draw\lv_draw_img.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\draw\lv_draw_img.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/chart/lv_chart.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\lvgl.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\lvgl.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\lvgl.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\lvgl.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/checkbox/lv_checkbox.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/colorwheel/lv_colorwheel.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\lvgl.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\lvgl.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/dropdown/lv_dropdown.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/dropdown/../label/lv_label.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/img/lv_img.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/imgbtn/lv_imgbtn.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/keyboard/lv_keyboard.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/keyboard/../btnmatrix/lv_btnmatrix.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/label/lv_label.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/led/lv_led.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/led/../../core/lv_obj.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/line/lv_line.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/list/lv_list.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/menu/lv_menu.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/meter/lv_meter.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\lvgl.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\lvgl.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/msgbox/lv_msgbox.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/roller/lv_roller.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/roller/../label/lv_label.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/slider/lv_slider.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/slider/../bar/lv_bar.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/span/lv_span.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\lvgl.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\lvgl.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/spinbox/lv_spinbox.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/spinbox/../textarea/lv_textarea.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\widgets\label\lv_label.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\widgets\label\lv_label.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/spinner/lv_spinner.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\lvgl.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\lvgl.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/switch/lv_switch.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/table/lv_table.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/table/../label/lv_label.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/tabview/lv_tabview.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\lvgl.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\lvgl.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/textarea/lv_textarea.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/tileview/lv_tileview.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/win/lv_win.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\lvgl.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\lvgl.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/others/snapshot/lv_snapshot.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/others/monkey/lv_monkey.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\lvgl.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\lvgl.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/others/gridnav/lv_gridnav.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/others/fragment/lv_fragment.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/others/imgfont/lv_imgfont.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\lvgl.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\lvgl.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/others/msg/lv_msg.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/others/msg/../../core/lv_obj.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/others/ime/lv_ime_pinyin.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\lvgl.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\lvgl.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/others/file_explorer/lv_file_explorer.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\lvgl.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\lvgl.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/libs/bmp/lv_bmp.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/libs/bmp/../../lv_conf_internal.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/libs/fsdrv/lv_fsdrv.h \
@@ -240,33 +240,33 @@ Obj/bmp_lv_bmp.o: ../sdk/lib/lvgl/src/libs/bmp/lv_bmp.c \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/libs/png/lv_png.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/libs/png/../../lv_conf_internal.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/libs/gif/lv_gif.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\lvgl.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\lvgl.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/libs/qrcode/lv_qrcode.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\lvgl.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\lvgl.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/libs/sjpg/lv_sjpg.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/libs/freetype/lv_freetype.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\lvgl.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\lvgl.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/libs/rlottie/lv_rlottie.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\lvgl.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\lvgl.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/libs/ffmpeg/lv_ffmpeg.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\lvgl.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\lvgl.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/libs/tiny_ttf/lv_tiny_ttf.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\lvgl.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\lvgl.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/layouts/flex/lv_flex.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/layouts/grid/lv_grid.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/draw/lv_draw.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/themes/lv_themes.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/themes/default/lv_theme_default.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\core\lv_theme.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\core\lv_theme.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/themes/mono/lv_theme_mono.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/themes/mono/../../core/lv_obj.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/themes/mono/../../core/lv_theme.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/themes/basic/lv_theme_basic.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\core\lv_theme.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\core\lv_theme.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/lv_api_map.h \
  ../sdk/lib/lvgl/src/libs/bmp/../../../src/../lvgl.h
 
@@ -396,19 +396,19 @@ project_config.h:
 
 ../sdk/lib/lvgl/src/libs/bmp/../../../src/hal/../draw/../misc/lv_style.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\font\lv_font.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\font\lv_font.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\font\lv_symbol_def.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\font\lv_symbol_def.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\misc\lv_area.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\misc\lv_area.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h:
 
 ../sdk/lib/lvgl/src/libs/bmp/../../../src/hal/../draw/../misc/lv_color.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h:
 
 ../sdk/lib/lvgl/src/libs/bmp/../../../src/hal/../draw/../misc/lv_assert.h:
 
@@ -454,13 +454,13 @@ e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h:
 
 ../sdk/lib/lvgl/src/libs/bmp/../../../src/hal/../draw/sw/lv_draw_sw_dither.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\core\lv_obj_pos.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\core\lv_obj_pos.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\misc\lv_area.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\misc\lv_area.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\misc\lv_color.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\misc\lv_color.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\misc\lv_style.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\misc\lv_style.h:
 
 ../sdk/lib/lvgl/src/libs/bmp/../../../src/hal/../draw/lv_draw_label.h:
 
@@ -568,13 +568,13 @@ e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\misc\lv_style.h:
 
 ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/animimg/../img/lv_img.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\misc\lv_fs.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\misc\lv_fs.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\draw\lv_draw.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\draw\lv_draw.h:
 
 ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/arc/lv_arc.h:
 
@@ -592,17 +592,17 @@ e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\draw\lv_draw.h:
 
 ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/bar/../label/lv_label.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\font\lv_font.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\font\lv_font.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\font\lv_symbol_def.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\font\lv_symbol_def.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\misc\lv_txt.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\misc\lv_txt.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\draw\lv_draw.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\draw\lv_draw.h:
 
 ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/btn/lv_btn.h:
 
@@ -612,9 +612,9 @@ e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\draw\lv_draw.h:
 
 ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/btnmatrix/lv_btnmatrix.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h:
 
 ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/calendar/lv_calendar.h:
 
@@ -622,39 +622,39 @@ e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h:
 
 ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/calendar/lv_calendar_header_arrow.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h:
 
 ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/calendar/lv_calendar_header_dropdown.h:
 
 ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/canvas/lv_canvas.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h:
 
 ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/canvas/../img/lv_img.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\draw\lv_draw_img.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\draw\lv_draw_img.h:
 
 ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/chart/lv_chart.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\lvgl.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\lvgl.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\lvgl.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\lvgl.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h:
 
 ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/checkbox/lv_checkbox.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h:
 
 ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/colorwheel/lv_colorwheel.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\lvgl.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\lvgl.h:
 
 ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/dropdown/lv_dropdown.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h:
 
 ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/dropdown/../label/lv_label.h:
 
@@ -662,7 +662,7 @@ e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h:
 
 ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/imgbtn/lv_imgbtn.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h:
 
 ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/keyboard/lv_keyboard.h:
 
@@ -676,27 +676,27 @@ e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h:
 
 ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/line/lv_line.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h:
 
 ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/list/lv_list.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h:
 
 ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/menu/lv_menu.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h:
 
 ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/meter/lv_meter.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\lvgl.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\lvgl.h:
 
 ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/msgbox/lv_msgbox.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h:
 
 ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/roller/lv_roller.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h:
 
 ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/roller/../label/lv_label.h:
 
@@ -706,23 +706,23 @@ e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h:
 
 ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/span/lv_span.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\lvgl.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\lvgl.h:
 
 ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/spinbox/lv_spinbox.h:
 
 ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/spinbox/../textarea/lv_textarea.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\widgets\label\lv_label.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\widgets\label\lv_label.h:
 
 ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/spinner/lv_spinner.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\lvgl.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\lvgl.h:
 
 ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/switch/lv_switch.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h:
 
 ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/table/lv_table.h:
 
@@ -730,37 +730,37 @@ e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h:
 
 ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/tabview/lv_tabview.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\lvgl.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\lvgl.h:
 
 ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/textarea/lv_textarea.h:
 
 ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/tileview/lv_tileview.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h:
 
 ../sdk/lib/lvgl/src/libs/bmp/../../../src/widgets/win/lv_win.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\lvgl.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\lvgl.h:
 
 ../sdk/lib/lvgl/src/libs/bmp/../../../src/others/snapshot/lv_snapshot.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h:
 
 ../sdk/lib/lvgl/src/libs/bmp/../../../src/others/monkey/lv_monkey.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\lvgl.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\lvgl.h:
 
 ../sdk/lib/lvgl/src/libs/bmp/../../../src/others/gridnav/lv_gridnav.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h:
 
 ../sdk/lib/lvgl/src/libs/bmp/../../../src/others/fragment/lv_fragment.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h:
 
 ../sdk/lib/lvgl/src/libs/bmp/../../../src/others/imgfont/lv_imgfont.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\lvgl.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\lvgl.h:
 
 ../sdk/lib/lvgl/src/libs/bmp/../../../src/others/msg/lv_msg.h:
 
@@ -768,11 +768,11 @@ e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\lvgl.h:
 
 ../sdk/lib/lvgl/src/libs/bmp/../../../src/others/ime/lv_ime_pinyin.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\lvgl.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\lvgl.h:
 
 ../sdk/lib/lvgl/src/libs/bmp/../../../src/others/file_explorer/lv_file_explorer.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\lvgl.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\lvgl.h:
 
 ../sdk/lib/lvgl/src/libs/bmp/../../../src/libs/bmp/lv_bmp.h:
 
@@ -788,37 +788,37 @@ e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\lvgl.h:
 
 ../sdk/lib/lvgl/src/libs/bmp/../../../src/libs/gif/lv_gif.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\lvgl.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\lvgl.h:
 
 ../sdk/lib/lvgl/src/libs/bmp/../../../src/libs/qrcode/lv_qrcode.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\lvgl.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\lvgl.h:
 
 ../sdk/lib/lvgl/src/libs/bmp/../../../src/libs/sjpg/lv_sjpg.h:
 
 ../sdk/lib/lvgl/src/libs/bmp/../../../src/libs/freetype/lv_freetype.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\lvgl.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\lvgl.h:
 
 ../sdk/lib/lvgl/src/libs/bmp/../../../src/libs/rlottie/lv_rlottie.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\lvgl.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\lvgl.h:
 
 ../sdk/lib/lvgl/src/libs/bmp/../../../src/libs/ffmpeg/lv_ffmpeg.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\lvgl.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\lvgl.h:
 
 ../sdk/lib/lvgl/src/libs/bmp/../../../src/libs/tiny_ttf/lv_tiny_ttf.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\lvgl.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\lvgl.h:
 
 ../sdk/lib/lvgl/src/libs/bmp/../../../src/layouts/flex/lv_flex.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h:
 
 ../sdk/lib/lvgl/src/libs/bmp/../../../src/layouts/grid/lv_grid.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h:
 
 ../sdk/lib/lvgl/src/libs/bmp/../../../src/draw/lv_draw.h:
 
@@ -826,9 +826,9 @@ e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h:
 
 ../sdk/lib/lvgl/src/libs/bmp/../../../src/themes/default/lv_theme_default.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\core\lv_theme.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\core\lv_theme.h:
 
 ../sdk/lib/lvgl/src/libs/bmp/../../../src/themes/mono/lv_theme_mono.h:
 
@@ -838,9 +838,9 @@ e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\core\lv_theme.h:
 
 ../sdk/lib/lvgl/src/libs/bmp/../../../src/themes/basic/lv_theme_basic.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\core\lv_obj.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\core\lv_theme.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\core\lv_theme.h:
 
 ../sdk/lib/lvgl/src/libs/bmp/../../../src/lv_api_map.h:
 

@@ -305,7 +305,7 @@ void lv_example_msgbox_1(void)
 volatile uint8_t p0p1_switch_flag = 0;  // P0/P1显示切换标志（0=P0背景/P1视频，1=P0视频/P1背景）
 uint8_t viewSwitch_flag = 1;           // 视图切换标志
 uint8_t un_viewSwitch_flag;           // 反向视图切换标志
-volatile lcd_delay_time = 0;         // LCD延迟时间（用于显示刷新控制）
+volatile uint32_t lcd_delay_time = 0;         // LCD延迟时间（用于显示刷新控制）
 
 // ============================================================================
 // LCD延迟刷新控制
@@ -400,7 +400,7 @@ void un_view_switch(uint8_t p0p1_flag)
             jpg_dec_scale_del();                       // 删除旧的缩放配置
             set_lcd_photo1_config(SCALE_WIDTH, SCALE_HIGH, 0);  // 配置P1为照片显示
             // lcdc_set_video_en(lcd_dev,0);
-            jpg_decode_scale_config((uint32))video_decode_mem);  // 配置视频解码输出到P0
+            jpg_decode_scale_config((uint32_t)video_decode_mem);  // 配置视频解码输出到P0
             set_lcd_photo0_config(96, 128, 0);           // 配置P0显示尺寸（96x128小窗口）
             scale_to_lcd_config();                      // 应用缩放配置
 
@@ -419,7 +419,7 @@ void un_view_switch(uint8_t p0p1_flag)
             jpg_decode_scale_to_p0_config((uint32_t)video_psram_mem);   // 视频解码到P0
             scale3_to_p1_config();                        // DVP缩放输出到P1
 
-            extern volatile uint32 decode_num;
+            extern volatile uint32_t decode_num;
             extern uint32 scale3_num;
 
             scale3_num = 0;
@@ -537,8 +537,8 @@ void view_switch(uint8_t p0p1_flag)
         scale3_to_p1_config();
 
         {
-            extern volatile uint32 decode_num;
-            extern uint32 scale3_num ;
+            extern volatile uint32_t decode_num;
+            extern uint32_t scale3_num;
 
             scale3_num = 0;
             decode_num = 0;
@@ -584,8 +584,8 @@ void view_switch(uint8_t p0p1_flag)
         scale_to_lcd_config();
         #if 0
         {
-            extern volatile uint32 decode_num;
-            extern uint32 scale3_num ;
+            extern volatile uint32_t decode_num;
+            extern uint32_t scale3_num;
 
             //scale3_num =0;
             //decode_num=0;
@@ -627,8 +627,8 @@ void view_switch(uint8_t p0p1_flag)
         scale_to_lcd_config();
         #if 0
         {
-            extern volatile uint32 decode_num;
-            extern uint32 scale3_num ;
+            extern volatile uint32_t decode_num;
+            extern uint32_t scale3_num;
 
             //scale3_num =0;
             //decode_num=0;
@@ -1106,7 +1106,7 @@ void ui_intercomPage_screen_init()
     ui_voiceinfo_lable = lv_label_create(ui_intercomBtmBar);
     lv_obj_set_width(ui_voiceinfo_lable, LV_SIZE_CONTENT);
     lv_obj_set_height(ui_voiceinfo_lable, LV_SIZE_CONTENT);
-    lv_obj_set_align(ui_voiceinfo_lable, LV_ALIGN_RIGHT_MID, 0, 0);  // 右侧居中
+    lv_obj_align(ui_voiceinfo_lable, LV_ALIGN_RIGHT_MID, 0, 0);  // 右侧居中
     lv_label_set_text(ui_voiceinfo_lable, "Voice:normal");  // 默认显示"Voice:normal"
 
     lv_obj_set_style_text_color(ui_voiceinfo_lable, lv_color_hex(0xFFFFFF), LV_PART_MAIN | LV_STATE_DEFAULT);
@@ -1140,7 +1140,7 @@ void ui_intercomPage_screen_init()
     lv_obj_set_height(ui_focusImg, LV_SIZE_CONTENT);
     lv_obj_add_flag(ui_focusImg, LV_OBJ_FLAG_ADV_HITTEST);
     lv_obj_clear_flag(ui_focusImg, LV_OBJ_FLAG_SCROLLABLE);
-    lv_obj_align(ui_focusImg, LV_ALIGN_CENTER);  // 居中显示
+    lv_obj_align(ui_focusImg, LV_ALIGN_CENTER, 0, 0);  // 居中显示
 
     lv_obj_add_flag(ui_focusImg, LV_OBJ_FLAG_HIDDEN);  // 默认隐藏，拍照时显示
 

@@ -53,7 +53,7 @@ Obj/screens_ui_homePage.o: ../sdk/lib/fly_gui/screens/ui_homePage.c \
  ../sdk/lib/lvgl/demos/../src/hal/../draw/../misc/../font/../lv_conf_internal.h \
  ../sdk/lib/lvgl/demos/../src/hal/../draw/../misc/../font/lv_symbol_def.h \
  ../sdk/lib/lvgl/demos/../src/hal/../draw/../misc/../font/../misc/lv_area.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h \
  ../sdk/lib/lvgl/demos/../src/hal/../draw/../misc/lv_color.h \
  ../sdk/lib/lvgl/demos/../src/hal/../draw/../misc/../lv_conf_internal.h \
  ../sdk/lib/lvgl/demos/../src/hal/../draw/../misc/lv_assert.h \
@@ -237,7 +237,7 @@ Obj/screens_ui_homePage.o: ../sdk/lib/fly_gui/screens/ui_homePage.c \
  ../sdk/lib/lvgl/demos/../src/others/ime/lv_ime_pinyin.h \
  ../sdk/lib/lvgl/demos/../src/others/ime/../../../lvgl.h \
  ../sdk/lib/lvgl/demos/../src/others/file_explorer/lv_file_explorer.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\lvgl.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\lvgl.h \
  ../sdk/lib/lvgl/demos/../src/libs/bmp/lv_bmp.h \
  ../sdk/lib/lvgl/demos/../src/libs/bmp/../../lv_conf_internal.h \
  ../sdk/lib/lvgl/demos/../src/libs/fsdrv/lv_fsdrv.h \
@@ -442,7 +442,7 @@ project_config.h:
 
 ../sdk/lib/lvgl/demos/../src/hal/../draw/../misc/../font/../misc/lv_area.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h:
 
 ../sdk/lib/lvgl/demos/../src/hal/../draw/../misc/lv_color.h:
 
@@ -810,7 +810,7 @@ e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h:
 
 ../sdk/lib/lvgl/demos/../src/others/file_explorer/lv_file_explorer.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\lvgl.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\lvgl.h:
 
 ../sdk/lib/lvgl/demos/../src/libs/bmp/lv_bmp.h:
 

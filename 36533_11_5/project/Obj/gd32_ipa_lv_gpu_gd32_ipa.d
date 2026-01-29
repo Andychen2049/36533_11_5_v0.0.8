@@ -43,19 +43,19 @@ Obj/gd32_ipa_lv_gpu_gd32_ipa.o: \
  ../sdk/lib/lvgl/src/draw/gd32_ipa/../../hal/../misc/../lv_conf_internal.h \
  ../sdk/lib/lvgl/src/draw/gd32_ipa/../../hal/../misc/lv_timer.h \
  ../sdk/lib/lvgl/src/draw/gd32_ipa/../../hal/../misc/../hal/lv_hal_tick.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h \
  ../sdk/lib/lvgl/src/draw/gd32_ipa/../../hal/lv_hal_tick.h \
  ../sdk/lib/lvgl/src/draw/gd32_ipa/../../hal/../draw/lv_draw.h \
  ../sdk/lib/lvgl/src/draw/gd32_ipa/../../hal/../draw/../lv_conf_internal.h \
  ../sdk/lib/lvgl/src/draw/gd32_ipa/../../hal/../draw/../misc/lv_style.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\font\lv_font.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\font\lv_symbol_def.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\misc\lv_area.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\font\lv_font.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\font\lv_symbol_def.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\misc\lv_area.h \
  ../sdk/lib/lvgl/src/draw/gd32_ipa/../../hal/../draw/../misc/lv_color.h \
  ../sdk/lib/lvgl/src/draw/gd32_ipa/../../hal/../draw/../misc/lv_area.h \
  ../sdk/lib/lvgl/src/draw/gd32_ipa/../../hal/../draw/../misc/lv_anim.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h \
  ../sdk/lib/lvgl/src/draw/gd32_ipa/../../hal/../draw/../misc/lv_txt.h \
  ../sdk/lib/lvgl/src/draw/gd32_ipa/../../hal/../draw/../misc/lv_printf.h \
  ../sdk/lib/lvgl/src/draw/gd32_ipa/../../hal/../draw/../misc/lv_types.h \
@@ -73,10 +73,10 @@ Obj/gd32_ipa_lv_gpu_gd32_ipa.o: \
  ../sdk/lib/lvgl/src/draw/gd32_ipa/../../hal/../draw/lv_draw_rect.h \
  ../sdk/lib/lvgl/src/draw/gd32_ipa/../../hal/../draw/sw/lv_draw_sw_gradient.h \
  ../sdk/lib/lvgl/src/draw/gd32_ipa/../../hal/../draw/sw/lv_draw_sw_dither.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\core\lv_obj_pos.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\misc\lv_area.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\misc\lv_color.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\misc\lv_style.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\core\lv_obj_pos.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\misc\lv_area.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\misc\lv_color.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\misc\lv_style.h \
  ../sdk/lib/lvgl/src/draw/gd32_ipa/../../hal/../draw/lv_draw_label.h \
  ../sdk/lib/lvgl/src/draw/gd32_ipa/../../hal/../draw/../misc/lv_bidi.h \
  ../sdk/lib/lvgl/src/draw/gd32_ipa/../../hal/../draw/lv_draw_img.h \
@@ -242,7 +242,7 @@ project_config.h:
 
 ../sdk/lib/lvgl/src/draw/gd32_ipa/../../hal/../misc/../hal/lv_hal_tick.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h:
 
 ../sdk/lib/lvgl/src/draw/gd32_ipa/../../hal/lv_hal_tick.h:
 
@@ -252,13 +252,13 @@ e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h:
 
 ../sdk/lib/lvgl/src/draw/gd32_ipa/../../hal/../draw/../misc/lv_style.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\font\lv_font.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\font\lv_font.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\font\lv_symbol_def.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\font\lv_symbol_def.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\misc\lv_area.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\misc\lv_area.h:
 
 ../sdk/lib/lvgl/src/draw/gd32_ipa/../../hal/../draw/../misc/lv_color.h:
 
@@ -266,7 +266,7 @@ e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\misc\lv_area.h:
 
 ../sdk/lib/lvgl/src/draw/gd32_ipa/../../hal/../draw/../misc/lv_anim.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h:
 
 ../sdk/lib/lvgl/src/draw/gd32_ipa/../../hal/../draw/../misc/lv_txt.h:
 
@@ -302,13 +302,13 @@ e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\lv_conf_internal.h:
 
 ../sdk/lib/lvgl/src/draw/gd32_ipa/../../hal/../draw/sw/lv_draw_sw_dither.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\core\lv_obj_pos.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\core\lv_obj_pos.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\misc\lv_area.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\misc\lv_area.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\misc\lv_color.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\misc\lv_color.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\misc\lv_style.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\misc\lv_style.h:
 
 ../sdk/lib/lvgl/src/draw/gd32_ipa/../../hal/../draw/lv_draw_label.h:
 

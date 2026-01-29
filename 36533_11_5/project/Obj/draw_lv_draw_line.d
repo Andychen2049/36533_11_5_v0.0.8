@@ -70,7 +70,7 @@ Obj/draw_lv_draw_line.o: ../sdk/lib/lvgl/src/draw/lv_draw_line.c \
  ../sdk/lib/lvgl/src/draw/../core/../hal/../draw/sw/lv_draw_sw_gradient.h \
  ../sdk/lib/lvgl/src/draw/../core/../hal/../draw/sw/lv_draw_sw_dither.h \
  ../sdk/lib/lvgl/src/draw/../core/../hal/../draw/sw/../../core/lv_obj_pos.h \
- e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\misc\lv_area.h \
+ e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\misc\lv_area.h \
  ../sdk/lib/lvgl/src/draw/../core/../hal/../draw/sw/../../misc/lv_color.h \
  ../sdk/lib/lvgl/src/draw/../core/../hal/../draw/sw/../../misc/lv_style.h \
  ../sdk/lib/lvgl/src/draw/../core/../hal/../draw/lv_draw_label.h \
@@ -286,7 +286,7 @@ project_config.h:
 
 ../sdk/lib/lvgl/src/draw/../core/../hal/../draw/sw/../../core/lv_obj_pos.h:
 
-e:\taxin_code\36533_11_5_v0.0.6\36533_11_5\sdk\lib\lvgl\src\misc\lv_area.h:
+e:\taxin_code\36533_11_5_v0.0.7\36533_11_5\sdk\lib\lvgl\src\misc\lv_area.h:
 
 ../sdk/lib/lvgl/src/draw/../core/../hal/../draw/sw/../../misc/lv_color.h:
 

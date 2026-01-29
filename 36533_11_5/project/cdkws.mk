@@ -7,7 +7,7 @@ Project_Title:
 
 Project_PreBuild:
 	@echo Executing Pre Build commands ...
-	@export CDKPath="D:/C-Sky/CDK" CDK_VERSION="V2.24.14" CPU="CK803S" ProjectName="fpv_app_umac4" ProjectPath="E:/TAXIN_code/36533_11_5_v0.0.6/36533_11_5/project/" && E:/TAXIN_code/36533_11_5_v0.0.6/36533_11_5/project/prebuild.sh $<
+	@export CDKPath="D:/C-Sky/CDK" CDK_VERSION="V2.24.14" CPU="CK803S" ProjectName="fpv_app_umac4" ProjectPath="E:/TAXIN_code/36533_11_5_v0.0.7/36533_11_5/project/" && E:/TAXIN_code/36533_11_5_v0.0.7/36533_11_5/project/prebuild.sh $<
 	@echo Done
 
 Project_Build:
@@ -15,7 +15,7 @@ Project_Build:
 
 Project_PostBuild:
 	@echo Executing Post Build commands ...
-	@export CDKPath="D:/C-Sky/CDK" CDK_VERSION="V2.24.14" CPU="CK803S" ProjectName="fpv_app_umac4" ProjectPath="E:/TAXIN_code/36533_11_5_v0.0.6/36533_11_5/project/" && E:/TAXIN_code/36533_11_5_v0.0.6/36533_11_5/project/BuildBIN.sh
+	@export CDKPath="D:/C-Sky/CDK" CDK_VERSION="V2.24.14" CPU="CK803S" ProjectName="fpv_app_umac4" ProjectPath="E:/TAXIN_code/36533_11_5_v0.0.7/36533_11_5/project/" && E:/TAXIN_code/36533_11_5_v0.0.7/36533_11_5/project/BuildBIN.sh
 	@echo Done
 
 
